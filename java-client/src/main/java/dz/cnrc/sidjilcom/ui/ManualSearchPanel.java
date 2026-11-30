@@ -156,7 +156,7 @@ public class ManualSearchPanel extends JPanel {
         new SwingWorker<SearchResult, Void>() {
             @Override
             protected SearchResult doInBackground() {
-                return client.searchPersonnePhysique(nom, prenom, date);
+                return client.searchPersonnePhysique2(nom, prenom, date);
             }
 
             @Override

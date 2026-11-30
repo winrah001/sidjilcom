@@ -338,7 +338,7 @@ public class XlsxBatchPanel extends JPanel {
                     appendLog("\n>>> Ligne " + (i + 1) + " / " + tableModel.getRowCount() + " : [" + nom + " | " + prenom + " | " + dateNaissance + "]");
 
                     // Soumission de la recherche Personne Physique (Formulaire 2)
-                    SearchResult res = client.searchPersonnePhysique(nom, prenom, dateNaissance);
+                    SearchResult res = client.searchPersonnePhysique2(nom, prenom, dateNaissance);
 
                     String resultString = res.getFormattedResult();
                     String status = res.isNoResultFound() ? "Aucun résultat" : (res.isSuccess() ? "Trouvé" : "Erreur");

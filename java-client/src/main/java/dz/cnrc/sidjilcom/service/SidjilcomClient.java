@@ -971,7 +971,79 @@ private void senariozero(){
             return URLEncoder.encode(value, StandardCharsets.UTF_8);
         }
 
+    public SearchResult searchPersonnePhysique2(String nom, String prenom, String dateNaissance) {
+        try {
+            // 1. Fresh GET of the form: cookies + Liferay.authToken + hidden fields
+            String html = selectRecherchePersonnePhysique();
+            Matcher m = AUTH_TOKEN_PATTERN.matcher(html);
+            String pAuth = m.find() ? m.group(1) : "";
 
+            String portletId = "dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK";
+            String ns = "_" + portletId + "_";
+            String base = "https://sidjilcom.cnrc.dz/fr/group/sidjilcom/repertoire-des-commercants";
+
+            // 2. Action URL built from the base, NOT from RECHERCHE_PP_URL
+            String actionUrl = base
+                    + "?p_p_id=" + portletId
+                    + "&p_p_lifecycle=1&p_p_state=normal&p_p_mode=view"
+                    + "&" + ns + "javax.portlet.action=action"
+                    + "&p_auth=" + URLEncoder.encode(pAuth, StandardCharsets.UTF_8);
+
+            // 3. Hidden fields from the form that actually contains the "nom" input
+            Map<String, String> params = new LinkedHashMap<>();
+            parseForms(html).stream()
+                    .filter(f -> f.inputNames.stream().anyMatch(n -> n.endsWith("_nom")))
+                    .findFirst()
+                    .ifPresent(f -> params.putAll(f.hiddenFields));
+            params.put(ns + "nom", nom);
+            params.put(ns + "prenom", prenom);
+            params.put(ns + "d_naiss", dateNaissance == null ? "" : dateNaissance);
+
+            // 4. Multipart body
+            String boundary = "----WebKitFormBoundary" + Long.toHexString(System.nanoTime());
+            StringBuilder body = new StringBuilder();
+            params.forEach((k, v) -> body.append("--").append(boundary).append("\r\n")
+                    .append("Content-Disposition: form-data; name=\"").append(k).append("\"\r\n\r\n")
+                    .append(v).append("\r\n"));
+            body.append("--").append(boundary).append("--\r\n");
+
+            HttpRequest.Builder post = HttpRequest.newBuilder()
+                    .uri(URI.create(actionUrl))
+                    .timeout(Duration.ofSeconds(30))
+                    .header("User-Agent", USER_AGENT)
+                    .header("Content-Type", "multipart/form-data; boundary=" + boundary)
+                    .header("Origin", "https://sidjilcom.cnrc.dz")
+                    .header("Referer", RECHERCHE_PP_URL)   // no X-Requested-With
+                    .POST(HttpRequest.BodyPublishers.ofString(body.toString()));
+            cookieManager.applyToRequest(post);
+
+            HttpResponse<String> resp = httpClient.send(post.build(), HttpResponse.BodyHandlers.ofString());
+            cookieManager.ingestCookiesFromResponse(resp);
+            log("POST -> HTTP " + resp.statusCode());
+
+            String responseHtml = resp.body();
+            int status = resp.statusCode();
+
+            // 5. Follow the 302: Location should be the lifecycle=0 ... javax.portlet.action=action URL
+            if (status >= 301 && status <= 303) {
+                String loc = resolveUrl(resp.headers().firstValue("Location").orElseThrow());
+                log("Redirected to: " + loc);
+                HttpRequest.Builder get = HttpRequest.newBuilder()
+                        .uri(URI.create(loc))
+                        .header("User-Agent", USER_AGENT)
+                        .header("Referer", RECHERCHE_PP_URL)
+                        .GET();
+                cookieManager.applyToRequest(get);
+                HttpResponse<String> r2 = httpClient.send(get.build(), HttpResponse.BodyHandlers.ofString());
+                cookieManager.ingestCookiesFromResponse(r2);
+                responseHtml = r2.body();
+                status = r2.statusCode();
+            }
+            return evaluateSearchResult(responseHtml, status);
+        } catch (Exception ex) {
+            return SearchResult.error(ex.getMessage(), 500);
+        }
+    }
 
 
     private String extractAttribute(String tagAttrs, String attrName) {
