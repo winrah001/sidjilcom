@@ -1,0 +1,1903 @@
+<!DOCTYPE html>
+<html class="ltr" dir="ltr" lang="fr-FR">
+<head><title>Recherche Commerçant Simple - Sidjilcom - CNRC</title>
+    <meta content="initial-scale=1.0, width=device-width" name="viewport"/>
+    <meta content="text/html; charset=UTF-8" http-equiv="content-type"/>
+    <link charset="utf-8" data-senna-track="permanent" href="/o/frontend-theme-font-awesome-web/css/main.css"
+          rel="stylesheet">
+    </script>
+    <script data-senna-track="permanent"
+            src="/combo?browserId=other&minifierType=js&languageId=fr_FR&b=7201&t=1795702030735&/o/frontend-js-jquery-web/jquery/jquery.min.js&/o/frontend-js-jquery-web/jquery/bootstrap.bundle.min.js&/o/frontend-js-jquery-web/jquery/collapsible_search.js&/o/frontend-js-jquery-web/jquery/fm.js&/o/frontend-js-jquery-web/jquery/form.js&/o/frontend-js-jquery-web/jquery/popper.min.js&/o/frontend-js-jquery-web/jquery/side_navigation.js"
+            type="text/javascript"></script>
+    <link href="https://sidjilcom.cnrc.dz/o/cnrc-public-theme/images/favicon.ico" rel="icon"/>
+    <link class="lfr-css-file" data-senna-track="temporary"
+          href="https://sidjilcom.cnrc.dz/o/cnrc-public-theme/css/clay.css?browserId=other&amp;themeId=cnrcpublictheme_WAR_cnrcpublictheme&amp;minifierType=css&amp;languageId=fr_FR&amp;b=7201&amp;t=1753518236000"
+          id="liferayAUICSS" rel="stylesheet" type="text/css"/>
+    <link data-senna-track="temporary"
+          href="/o/frontend-css-web/main.css?browserId=other&amp;themeId=cnrcpublictheme_WAR_cnrcpublictheme&amp;minifierType=css&amp;languageId=fr_FR&amp;b=7201&amp;t=1753518185746"
+          id="liferayPortalCSS" rel="stylesheet" type="text/css"/>
+    <link data-senna-track="temporary"
+          href="/combo?browserId=other&amp;minifierType=&amp;themeId=cnrcpublictheme_WAR_cnrcpublictheme&amp;languageId=fr_FR&amp;b=7201&amp;com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_FOOTER:%2Fcss%2Fmain.css&amp;com_liferay_portal_search_web_search_bar_portlet_SearchBarPortlet_INSTANCE_templateSearch:%2Fsearch%2Fbar%2Fcss%2Fmain.css&amp;com_liferay_product_navigation_product_menu_web_portlet_ProductMenuPortlet:%2Fcss%2Fmain.css&amp;com_liferay_product_navigation_user_personal_bar_web_portlet_ProductNavigationUserPersonalBarPortlet:%2Fcss%2Fmain.css&amp;dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK:%2Fcss%2Fmain.css&amp;t=1791367398000"
+          id="5c226334" rel="stylesheet" type="text/css"/>
+    <script data-senna-track="temporary" type="text/javascript">var Liferay = Liferay || {};
+    Liferay.Browser = {
+        acceptsGzip: function () {
+            return false
+        }, getMajorVersion: function () {
+            return 122
+        }, getRevision: function () {
+            return "537.36"
+        }, getVersion: function () {
+            return "122.0"
+        }, isAir: function () {
+            return false
+        }, isChrome: function () {
+            return true
+        }, isEdge: function () {
+            return false
+        }, isFirefox: function () {
+            return false
+        }, isGecko: function () {
+            return true
+        }, isIe: function () {
+            return false
+        }, isIphone: function () {
+            return false
+        }, isLinux: function () {
+            return false
+        }, isMac: function () {
+            return false
+        }, isMobile: function () {
+            return false
+        }, isMozilla: function () {
+            return false
+        },
+        isOpera: function () {
+            return false
+        }, isRtf: function () {
+            return true
+        }, isSafari: function () {
+            return true
+        }, isSun: function () {
+            return false
+        }, isWebKit: function () {
+            return true
+        }, isWindows: function () {
+            return true
+        }
+    };
+    Liferay.Data = Liferay.Data || {};
+    Liferay.Data.ICONS_INLINE_SVG = true;
+    Liferay.Data.NAV_SELECTOR = "#navigation";
+    Liferay.Data.NAV_SELECTOR_MOBILE = "#navigationCollapse";
+    Liferay.Data.isCustomizationView = function () {
+        return false
+    };
+    Liferay.Data.notices = [null];
+    Liferay.PortletKeys = {
+        DOCUMENT_LIBRARY: "com_liferay_document_library_web_portlet_DLPortlet",
+        DYNAMIC_DATA_MAPPING: "com_liferay_dynamic_data_mapping_web_portlet_DDMPortlet",
+        ITEM_SELECTOR: "com_liferay_item_selector_web_portlet_ItemSelectorPortlet"
+    };
+    Liferay.PropsValues = {
+        JAVASCRIPT_SINGLE_PAGE_APPLICATION_TIMEOUT: 0,
+        NTLM_AUTH_ENABLED: false,
+        UPLOAD_SERVLET_REQUEST_IMPL_MAX_SIZE: 2147483648
+    };
+    Liferay.ThemeDisplay = {
+        getLayoutId: function () {
+            return "11"
+        }, getLayoutRelativeControlPanelURL: function () {
+            return "/group/sidjilcom/~/control_panel/manage?p_p_id\x3ddz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK"
+        }, getLayoutRelativeURL: function () {
+            return "/group/sidjilcom/repertoire-des-commercants"
+        }, getLayoutURL: function () {
+            return "https://sidjilcom.cnrc.dz/group/sidjilcom/repertoire-des-commercants"
+        }, getParentLayoutId: function () {
+            return "0"
+        }, isControlPanel: function () {
+            return false
+        },
+        isPrivateLayout: function () {
+            return "true"
+        }, isVirtualLayout: function () {
+            return false
+        }, getBCP47LanguageId: function () {
+            return "fr-FR"
+        }, getCanonicalURL: function () {
+            return "https://sidjilcom.cnrc.dz/group/sidjilcom/repertoire-des-commercants"
+        }, getCDNBaseURL: function () {
+            return "https://sidjilcom.cnrc.dz"
+        }, getCDNDynamicResourcesHost: function () {
+            return ""
+        }, getCDNHost: function () {
+            return ""
+        }, getCompanyGroupId: function () {
+            return "20128"
+        }, getCompanyId: function () {
+            return "20101"
+        }, getDefaultLanguageId: function () {
+            return "fr_FR"
+        },
+        getDoAsUserIdEncoded: function () {
+            return ""
+        }, getLanguageId: function () {
+            return "fr_FR"
+        }, getParentGroupId: function () {
+            return "34501"
+        }, getPathContext: function () {
+            return ""
+        }, getPathImage: function () {
+            return "/image"
+        }, getPathJavaScript: function () {
+            return "/o/frontend-js-web"
+        }, getPathMain: function () {
+            return "/c"
+        }, getPathThemeImages: function () {
+            return "https://sidjilcom.cnrc.dz/o/cnrc-public-theme/images"
+        }, getPathThemeRoot: function () {
+            return "/o/cnrc-public-theme"
+        }, getPlid: function () {
+            return "48"
+        }, getPortalURL: function () {
+            return "https://sidjilcom.cnrc.dz"
+        },
+        getScopeGroupId: function () {
+            return "34501"
+        }, getScopeGroupIdOrLiveGroupId: function () {
+            return "34501"
+        }, getSessionId: function () {
+            return ""
+        }, getSiteAdminURL: function () {
+            return "https://sidjilcom.cnrc.dz/group/sidjilcom/~/control_panel/manage?p_p_lifecycle\x3d0\x26p_p_state\x3dmaximized\x26p_p_mode\x3dview"
+        }, getSiteGroupId: function () {
+            return "34501"
+        }, getURLControlPanel: function () {
+            return "/group/control_panel?refererPlid\x3d48"
+        }, getURLHome: function () {
+            return "https://sidjilcom.cnrc.dz/web/sidjilcom"
+        }, getUserEmailAddress: function () {
+            return "daira-22-telagh@gmail.com"
+        },
+        getUserId: function () {
+            return "1792689"
+        }, getUserName: function () {
+            return "\\u0074\\u0065\\u006c\\u0061\\u0067\\u0068\\u0020\\u0064\\u0061\\u0069\\u0072\\u0061"
+        }, isAddSessionIdToURL: function () {
+            return false
+        }, isImpersonated: function () {
+            return false
+        }, isSignedIn: function () {
+            return true
+        }, isStateExclusive: function () {
+            return false
+        }, isStateMaximized: function () {
+            return false
+        }, isStatePopUp: function () {
+            return false
+        }
+    };
+    var themeDisplay = Liferay.ThemeDisplay;
+    Liferay.AUI = {
+        getAvailableLangPath: function () {
+            return "available_languages.jsp?browserId\x3dother\x26themeId\x3dcnrcpublictheme_WAR_cnrcpublictheme\x26colorSchemeId\x3d01\x26minifierType\x3djs\x26languageId\x3dfr_FR\x26b\x3d7201\x26t\x3d1795702071382"
+        }, getCombine: function () {
+            return true
+        }, getComboPath: function () {
+            return "/combo/?browserId\x3dother\x26minifierType\x3d\x26languageId\x3dfr_FR\x26b\x3d7201\x26t\x3d1753518185427\x26"
+        }, getDateFormat: function () {
+            return "%d/%m/%Y"
+        }, getEditorCKEditorPath: function () {
+            return "/o/frontend-editor-ckeditor-web"
+        },
+        getFilter: function () {
+            var filter = "raw";
+            filter = "min";
+            return filter
+        }, getFilterConfig: function () {
+            var instance = this;
+            var filterConfig = null;
+            if (!instance.getCombine()) filterConfig = {
+                replaceStr: ".js" + instance.getStaticResourceURLParams(),
+                searchExp: "\\.js$"
+            };
+            return filterConfig
+        }, getJavaScriptRootPath: function () {
+            return "/o/frontend-js-web"
+        }, getLangPath: function () {
+            return "aui_lang.jsp?browserId\x3dother\x26themeId\x3dcnrcpublictheme_WAR_cnrcpublictheme\x26colorSchemeId\x3d01\x26minifierType\x3djs\x26languageId\x3dfr_FR\x26b\x3d7201\x26t\x3d1753518185427"
+        },
+        getPortletRootPath: function () {
+            return "/html/portlet"
+        }, getStaticResourceURLParams: function () {
+            return "?browserId\x3dother\x26minifierType\x3d\x26languageId\x3dfr_FR\x26b\x3d7201\x26t\x3d1753518185427"
+        }
+    };
+    Liferay.authToken = "HG0Sie51";
+    Liferay.currentURL = "/group/sidjilcom/repertoire-des-commercants?p_p_id\x3ddz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK\x26p_p_lifecycle\x3d0\x26p_p_state\x3dnormal\x26p_p_mode\x3dview\x26_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_mvcPath\x3d%2FrecherchePP.jsp";
+    Liferay.currentURLEncoded = "%2Fgroup%2Fsidjilcom%2Frepertoire-des-commercants%3Fp_p_id%3Ddz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_mvcPath%3D%252FrecherchePP.jsp";</script>
+    <script src="/o/js_loader_config?t=1795702030581" type="text/javascript"></script>
+    <script data-senna-track="permanent"
+            src="/combo?browserId=other&minifierType=js&languageId=fr_FR&b=7201&t=1753518185427&/o/frontend-js-web/loader/config.js&/o/frontend-js-web/loader/loader.js&/o/frontend-js-web/aui/aui/aui.js&/o/frontend-js-web/aui/aui-base-html5-shiv/aui-base-html5-shiv.js&/o/frontend-js-web/liferay/browser_selectors.js&/o/frontend-js-web/liferay/modules.js&/o/frontend-js-web/liferay/aui_sandbox.js&/o/frontend-js-web/misc/svg4everybody.js&/o/frontend-js-web/aui/arraylist-add/arraylist-add.js&/o/frontend-js-web/aui/arraylist-filter/arraylist-filter.js&/o/frontend-js-web/aui/arraylist/arraylist.js&/o/frontend-js-web/aui/array-extras/array-extras.js&/o/frontend-js-web/aui/array-invoke/array-invoke.js&/o/frontend-js-web/aui/attribute-base/attribute-base.js&/o/frontend-js-web/aui/attribute-complex/attribute-complex.js&/o/frontend-js-web/aui/attribute-core/attribute-core.js&/o/frontend-js-web/aui/attribute-observable/attribute-observable.js&/o/frontend-js-web/aui/attribute-extras/attribute-extras.js&/o/frontend-js-web/aui/base-base/base-base.js&/o/frontend-js-web/aui/base-pluginhost/base-pluginhost.js&/o/frontend-js-web/aui/classnamemanager/classnamemanager.js&/o/frontend-js-web/aui/datatype-xml-format/datatype-xml-format.js&/o/frontend-js-web/aui/datatype-xml-parse/datatype-xml-parse.js&/o/frontend-js-web/aui/dom-base/dom-base.js&/o/frontend-js-web/aui/dom-core/dom-core.js&/o/frontend-js-web/aui/dom-screen/dom-screen.js&/o/frontend-js-web/aui/dom-style/dom-style.js&/o/frontend-js-web/aui/event-base/event-base.js&/o/frontend-js-web/aui/event-custom-base/event-custom-base.js&/o/frontend-js-web/aui/event-custom-complex/event-custom-complex.js&/o/frontend-js-web/aui/event-delegate/event-delegate.js&/o/frontend-js-web/aui/event-focus/event-focus.js&/o/frontend-js-web/aui/event-hover/event-hover.js&/o/frontend-js-web/aui/event-key/event-key.js&/o/frontend-js-web/aui/event-mouseenter/event-mouseenter.js&/o/frontend-js-web/aui/event-mousewheel/event-mousewheel.js"
+            type="text/javascript"></script>
+    <script data-senna-track="permanent"
+            src="/combo?browserId=other&minifierType=js&languageId=fr_FR&b=7201&t=1753518185427&/o/frontend-js-web/aui/event-outside/event-outside.js&/o/frontend-js-web/aui/event-resize/event-resize.js&/o/frontend-js-web/aui/event-simulate/event-simulate.js&/o/frontend-js-web/aui/event-synthetic/event-synthetic.js&/o/frontend-js-web/aui/intl/intl.js&/o/frontend-js-web/aui/io-base/io-base.js&/o/frontend-js-web/aui/io-form/io-form.js&/o/frontend-js-web/aui/io-queue/io-queue.js&/o/frontend-js-web/aui/io-upload-iframe/io-upload-iframe.js&/o/frontend-js-web/aui/io-xdr/io-xdr.js&/o/frontend-js-web/aui/json-parse/json-parse.js&/o/frontend-js-web/aui/json-stringify/json-stringify.js&/o/frontend-js-web/aui/node-base/node-base.js&/o/frontend-js-web/aui/node-core/node-core.js&/o/frontend-js-web/aui/node-event-delegate/node-event-delegate.js&/o/frontend-js-web/aui/node-event-simulate/node-event-simulate.js&/o/frontend-js-web/aui/node-focusmanager/node-focusmanager.js&/o/frontend-js-web/aui/node-pluginhost/node-pluginhost.js&/o/frontend-js-web/aui/node-screen/node-screen.js&/o/frontend-js-web/aui/node-style/node-style.js&/o/frontend-js-web/aui/oop/oop.js&/o/frontend-js-web/aui/plugin/plugin.js&/o/frontend-js-web/aui/pluginhost-base/pluginhost-base.js&/o/frontend-js-web/aui/pluginhost-config/pluginhost-config.js&/o/frontend-js-web/aui/querystring-stringify-simple/querystring-stringify-simple.js&/o/frontend-js-web/aui/queue-promote/queue-promote.js&/o/frontend-js-web/aui/selector-css2/selector-css2.js&/o/frontend-js-web/aui/selector-css3/selector-css3.js&/o/frontend-js-web/aui/selector-native/selector-native.js&/o/frontend-js-web/aui/selector/selector.js&/o/frontend-js-web/aui/widget-base/widget-base.js&/o/frontend-js-web/aui/widget-htmlparser/widget-htmlparser.js&/o/frontend-js-web/aui/widget-skin/widget-skin.js&/o/frontend-js-web/aui/widget-uievents/widget-uievents.js&/o/frontend-js-web/aui/yui-throttle/yui-throttle.js&/o/frontend-js-web/aui/aui-base-core/aui-base-core.js"
+            type="text/javascript"></script>
+    <script data-senna-track="permanent"
+            src="/combo?browserId=other&minifierType=js&languageId=fr_FR&b=7201&t=1753518185427&/o/frontend-js-web/aui/aui-base-lang/aui-base-lang.js&/o/frontend-js-web/aui/aui-classnamemanager/aui-classnamemanager.js&/o/frontend-js-web/aui/aui-component/aui-component.js&/o/frontend-js-web/aui/aui-debounce/aui-debounce.js&/o/frontend-js-web/aui/aui-delayed-task-deprecated/aui-delayed-task-deprecated.js&/o/frontend-js-web/aui/aui-event-base/aui-event-base.js&/o/frontend-js-web/aui/aui-event-input/aui-event-input.js&/o/frontend-js-web/aui/aui-form-validator/aui-form-validator.js&/o/frontend-js-web/aui/aui-node-base/aui-node-base.js&/o/frontend-js-web/aui/aui-node-html5/aui-node-html5.js&/o/frontend-js-web/aui/aui-selector/aui-selector.js&/o/frontend-js-web/aui/aui-timer/aui-timer.js&/o/frontend-js-web/liferay/dependency.js&/o/frontend-js-web/liferay/dom_task_runner.js&/o/frontend-js-web/liferay/events.js&/o/frontend-js-web/liferay/language.js&/o/frontend-js-web/liferay/lazy_load.js&/o/frontend-js-web/liferay/liferay.js&/o/frontend-js-web/liferay/util.js&/o/frontend-js-web/liferay/global.bundle.js&/o/frontend-js-web/liferay/portal.js&/o/frontend-js-web/liferay/portlet.js&/o/frontend-js-web/liferay/workflow.js&/o/frontend-js-web/liferay/form.js&/o/frontend-js-web/liferay/form_placeholders.js&/o/frontend-js-web/liferay/icon.js&/o/frontend-js-web/liferay/menu.js&/o/frontend-js-web/liferay/notice.js&/o/frontend-js-web/liferay/poller.js&/o/frontend-js-web/aui/async-queue/async-queue.js&/o/frontend-js-web/aui/base-build/base-build.js&/o/frontend-js-web/aui/cookie/cookie.js&/o/frontend-js-web/aui/event-touch/event-touch.js&/o/frontend-js-web/aui/overlay/overlay.js&/o/frontend-js-web/aui/querystring-stringify/querystring-stringify.js&/o/frontend-js-web/aui/widget-child/widget-child.js&/o/frontend-js-web/aui/widget-position-align/widget-position-align.js&/o/frontend-js-web/aui/widget-position-constrain/widget-position-constrain.js&/o/frontend-js-web/aui/widget-position/widget-position.js"
+            type="text/javascript"></script>
+    <script data-senna-track="permanent"
+            src="/combo?browserId=other&minifierType=js&languageId=fr_FR&b=7201&t=1753518185427&/o/frontend-js-web/aui/widget-stack/widget-stack.js&/o/frontend-js-web/aui/widget-stdmod/widget-stdmod.js&/o/frontend-js-web/aui/aui-aria/aui-aria.js&/o/frontend-js-web/aui/aui-io-plugin-deprecated/aui-io-plugin-deprecated.js&/o/frontend-js-web/aui/aui-io-request/aui-io-request.js&/o/frontend-js-web/aui/aui-loading-mask-deprecated/aui-loading-mask-deprecated.js&/o/frontend-js-web/aui/aui-overlay-base-deprecated/aui-overlay-base-deprecated.js&/o/frontend-js-web/aui/aui-overlay-context-deprecated/aui-overlay-context-deprecated.js&/o/frontend-js-web/aui/aui-overlay-manager-deprecated/aui-overlay-manager-deprecated.js&/o/frontend-js-web/aui/aui-overlay-mask-deprecated/aui-overlay-mask-deprecated.js&/o/frontend-js-web/aui/aui-parse-content/aui-parse-content.js&/o/frontend-js-web/liferay/layout_exporter.js&/o/frontend-js-web/liferay/session.js&/o/frontend-js-web/liferay/deprecated.js"
+            type="text/javascript"></script>
+    <script data-senna-track="temporary" src="/o/js_bundle_config?t=1795702044157" type="text/javascript"></script>
+    <script data-senna-track="temporary" type="text/javascript">Liferay._editControlsState = "visible";</script>
+    <link class="lfr-css-file" data-senna-track="temporary"
+          href="https://sidjilcom.cnrc.dz/o/cnrc-public-theme/css/main.css?browserId=other&amp;themeId=cnrcpublictheme_WAR_cnrcpublictheme&amp;minifierType=css&amp;languageId=fr_FR&amp;b=7201&amp;t=1753518236000"
+          id="liferayThemeCSS" rel="stylesheet" type="text/css"/>
+    <style data-senna-track="temporary" type="text/css"></style>
+    <script type="text/javascript">Liferay.Loader.require("frontend-js-spa-web@3.0.22/liferay/init.es", function (frontendJsSpaWeb3022LiferayInitEs) {
+        (function () {
+            var frontendJsSpaWebLiferayInitEs = frontendJsSpaWeb3022LiferayInitEs;
+            (function () {
+                var $ = AUI.$;
+                var _ = AUI._;
+                Liferay.SPA = Liferay.SPA || {};
+                Liferay.SPA.cacheExpirationTime = -1;
+                Liferay.SPA.clearScreensCache = false;
+                Liferay.SPA.debugEnabled = false;
+                Liferay.SPA.excludedPaths = ["/documents", "/image"];
+                Liferay.SPA.loginRedirect = "";
+                Liferay.SPA.navigationExceptionSelectors = ':not([target\x3d"_blank"]):not([data-senna-off]):not([data-resource-href]):not([data-cke-saved-href]):not([data-cke-saved-href])';
+                Liferay.SPA.requestTimeout = 0;
+                Liferay.SPA.userNotification = {
+                    message: "On dirait que cela prend plus de temps que pr\u00e9vu.",
+                    timeout: 3E4,
+                    title: "Oups"
+                };
+                frontendJsSpaWebLiferayInitEs.default.init(function (app) {
+                    app.setPortletsBlacklist({
+                        "com_liferay_nested_portlets_web_portlet_NestedPortletsPortlet": true,
+                        "com_liferay_site_navigation_directory_web_portlet_SitesDirectoryPortlet": true,
+                        "com_liferay_login_web_portlet_LoginPortlet": true,
+                        "com_liferay_login_web_portlet_FastLoginPortlet": true
+                    });
+                    app.setValidStatusCodes([221,
+                        490, 494, 499, 491, 492, 493, 495, 220])
+                })
+            })()
+        })()
+    });</script>
+    <link data-senna-track="permanent"
+          href="/o/product-navigation-control-menu-theme-contributor/product_navigation_control_menu.css?languageId=fr_FR"
+          rel="stylesheet" type="text/css"/>
+    <script data-senna-track="permanent"
+            src="/o/product-navigation-control-menu-theme-contributor/product_navigation_control_menu.js"
+            type="text/javascript"></script>
+    <link data-senna-track="permanent"
+          href="/o/product-navigation-product-menu-theme-contributor/product_navigation_product_menu.css?languageId=fr_FR"
+          rel="stylesheet" type="text/css"/>
+    <link data-senna-track="permanent"
+          href="/o/product-navigation-simulation-theme-contributor/css/simulation_panel.css?languageId=fr_FR"
+          rel="stylesheet" type="text/css"/>
+    <script data-senna-track="temporary"
+            type="text/javascript">if (window.Analytics) window._com_liferay_document_library_analytics_isViewFileEntry = false;</script>
+    <script type="text/javascript">Liferay.on("ddmFieldBlur", function (event) {
+        if (window.Analytics) Analytics.send("fieldBlurred", "Form", {
+            fieldName: event.fieldName,
+            focusDuration: event.focusDuration,
+            formId: event.formId,
+            page: event.page - 1
+        })
+    });
+    Liferay.on("ddmFieldFocus", function (event) {
+        if (window.Analytics) Analytics.send("fieldFocused", "Form", {
+            fieldName: event.fieldName,
+            formId: event.formId,
+            page: event.page - 1
+        })
+    });
+    Liferay.on("ddmFormPageShow", function (event) {
+        if (window.Analytics) Analytics.send("pageViewed", "Form", {
+            formId: event.formId,
+            page: event.page,
+            title: event.title
+        })
+    });
+    Liferay.on("ddmFormSubmit", function (event) {
+        if (window.Analytics) Analytics.send("formSubmitted", "Form", {formId: event.formId})
+    });
+    Liferay.on("ddmFormView", function (event) {
+        if (window.Analytics) Analytics.send("formViewed", "Form", {formId: event.formId, title: event.title})
+    });</script>
+    <script type="text/javascript" src="https://sidjilcom.cnrc.dz/o/cnrc-public-theme/js/owl.carousel.js"></script>
+</head>
+<body class="controls-visible has-control-menu closed yui3-skin-sam signed-in private-page site">
+<nav class="quick-access-nav" id="sqqs_quickAccessNav"><h1 class="hide-accessible">Navigation</h1>
+    <ul>
+        <li><a href="#main-content">Saut au contenu</a></li>
+    </ul>
+</nav>
+<div class="control-menu control-menu-level-1 hidden-print" data-qa-id="controlMenu" id="ControlMenu">
+    <div class="container-fluid container-fluid-max-xl"><h1 class="sr-only">En-tête d'administrateur</h1>
+        <ul class="control-menu-level-1-nav control-menu-nav" data-namespace="" data-qa-id="header" id="controlMenu">
+            <li class="control-menu-nav-category sites-control-group">
+                <ul class="control-menu-nav">
+                    <li class="control-menu-nav-item "><a aria-label="Menu"
+                                                          class="control-menu-icon lfr-portal-tooltip product-menu-toggle sidenav-toggler"
+                                                          data-content="body" data-qa-id="productMenu"
+                                                          data-target="#_com_liferay_product_navigation_product_menu_web_portlet_ProductMenuPortlet_sidenavSliderId"
+                                                          data-title="Menu" data-toggle="liferay-sidenav"
+                                                          data-type="fixed-push" data-type-mobile="fixed"
+                                                          data-url='https://sidjilcom.cnrc.dz/group/sidjilcom/repertoire-des-commercants?p_p_id=com_liferay_product_navigation_product_menu_web_portlet_ProductMenuPortlet&p_p_lifecycle=0&p_p_state=exclusive&_com_liferay_product_navigation_product_menu_web_portlet_ProductMenuPortlet_mvcPath=%2Fportlet%2Fproduct_menu.jsp&_com_liferay_product_navigation_product_menu_web_portlet_ProductMenuPortlet_selPpid='
+                                                          href="javascript:;"
+                                                          id="_com_liferay_product_navigation_product_menu_web_portlet_ProductMenuPortlet_sidenavToggleId">
+                        <div class="toast-animation">
+                            <div class="pm"></div>
+                            <div class="cn"></div>
+                        </div>
+                    </a></li>
+                </ul>
+            </li>
+            <li class="control-menu-nav-category tools-control-group">
+                <ul class="control-menu-nav"></ul>
+            </li>
+            <li class="control-menu-nav-category user-control-group">
+                <ul class="control-menu-nav"></ul>
+            </li>
+        </ul>
+    </div>
+    <div class="control-menu-body">
+        <div class="closed hidden-print lfr-product-menu-panel sidenav-fixed sidenav-menu-slider"
+             id="_com_liferay_product_navigation_product_menu_web_portlet_ProductMenuPortlet_sidenavSliderId">
+            <div class="product-menu sidebar sidenav-menu">
+                <div class="portlet-boundary portlet-boundary_com_liferay_product_navigation_product_menu_web_portlet_ProductMenuPortlet_ portlet-static portlet-static-end portlet-decorate "
+                     id="p_p_id_com_liferay_product_navigation_product_menu_web_portlet_ProductMenuPortlet_"><span
+                        id="p_com_liferay_product_navigation_product_menu_web_portlet_ProductMenuPortlet"></span>
+                    <div class="lfr-product-menu-sidebar" id="productMenuSidebar">
+                        <div class="sidebar-header"><h1 class="sr-only">Menu d'administration du produit</h1>
+                            <div class="autofit-row">
+                                <div class="autofit-col autofit-col-expand"><a href="https://sidjilcom.cnrc.dz"> <span
+                                        class="company-details truncate-text"> <img alt="" class="company-logo"
+                                                                                    src="/image/company_logo?img_id=46931&t=1795729346207"/> <span
+                                        class="company-name">CNRC</span> </span> </a></div>
+                                <div class="autofit-col"><a href="javascript:;"
+                                                            class="d-inline-block d-md-none icon-monospaced sidenav-close"
+                                                            id="_com_liferay_product_navigation_product_menu_web_portlet_ProductMenuPortlet_qfkd____">
+                                    <svg class="lexicon-icon lexicon-icon-times" focusable="false" role="presentation">
+                                        <use data-href="https://sidjilcom.cnrc.dz/o/cnrc-public-theme/images/lexicon/icons.svg#times"></use>
+                                    </svg>
+                                </a></div>
+                            </div>
+                        </div>
+                        <div class="sidebar-body"></div>
+                    </div>
+                    <script type="text/javascript">AUI().use("aui-base", function (A) {
+                        (function () {
+                            var $ = AUI.$;
+                            var _ = AUI._;
+                            var sidenavToggle = document.getElementById("_com_liferay_product_navigation_product_menu_web_portlet_ProductMenuPortlet_sidenavToggleId");
+                            var sidenavInstance = Liferay.SideNavigation.initialize(sidenavToggle);
+                            Liferay.once("screenLoad", function () {
+                                Liferay.SideNavigation.destroy(sidenavToggle)
+                            });
+                            sidenavInstance.on("closed.lexicon.sidenav", function (event) {
+                                Liferay.Util.Session.set("com.liferay.product.navigation.product.menu.web_productMenuState",
+                                    "closed")
+                            });
+                            sidenavInstance.on("open.lexicon.sidenav", function (event) {
+                                Liferay.Util.Session.set("com.liferay.product.navigation.product.menu.web_productMenuState", "open")
+                            });
+                            if (Liferay.Util.isPhone() && document.body.classList.contains("open")) Liferay.SideNavigation.hide(sidenavToggle)
+                        })()
+                    });</script>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="controlMenuAlertsContainer"></div>
+</div>
+<div class="container-fluid not-admin-user" id="wrapper">
+    <header>
+        <div class="top-header d-flex justify-content-between px-4 row">
+            <div class="col-12 col-sm-12 col-md-6 col-lg-5 col-xl-4 d-flex align-items-center">
+                <div class="logo-company mx-3"><a href="https://sidjilcom.cnrc.dz/group/sidjilcom"> <img alt=""
+                                                                                                         src="https://sidjilcom.cnrc.dz/o/cnrc-public-theme/images/logo_fr.png"/>
+                </a></div>
+                <div><span
+                        class="little-text">R&eacute;publique Alg&eacute;rienne D&eacute;mocratique et Populaire</span> </br>
+                    <span class="little-text">Minist&egrave;re du Commerce Int&eacute;rieur et de la R&eacute;gulation du March&eacute; National</span> </br>
+                    <span class="big-text">Centre National du Registre du Commerce</span></div>
+            </div>
+            <div class="col-12 col-sm-12 col-md-6 col-lg-2 col-xl-4 flag d-flex justify-content-center"><img
+                    src="https://sidjilcom.cnrc.dz/o/cnrc-public-theme/images/Flag_of_Algeria.gif"/></div>
+            <div class="col-12 col-sm-12 col-md-6 col-lg-5 col-xl-4 header-list-action">
+                <div class="header-list d-flex">
+                    <div class="contact-us mx-3"><a href="https://sidjilcom.cnrc.dz/web/sidjilcom#contact-us">
+                        Contactez-nous </a></div>
+                    <div class="language-site mx-3">
+                        <div class="portlet-boundary portlet-boundary_com_liferay_site_navigation_language_web_portlet_SiteNavigationLanguagePortlet_ portlet-static portlet-static-end portlet-decorate portlet-language "
+                             id="p_p_id_com_liferay_site_navigation_language_web_portlet_SiteNavigationLanguagePortlet_INSTANCE_LANGUAGE_SCREEN_">
+                            <span id="p_com_liferay_site_navigation_language_web_portlet_SiteNavigationLanguagePortlet_INSTANCE_LANGUAGE_SCREEN"></span>
+                            <section class="portlet"
+                                     id="portlet_com_liferay_site_navigation_language_web_portlet_SiteNavigationLanguagePortlet_INSTANCE_LANGUAGE_SCREEN">
+                                <div class="portlet-content">
+                                    <div class="autofit-float autofit-row portlet-header">
+                                        <div class="autofit-col autofit-col-expand"><h2 class="portlet-title-text">
+                                            Sélecteur de Langue</h2></div>
+                                        <div class="autofit-col autofit-col-end">
+                                            <div class="autofit-section"></div>
+                                        </div>
+                                    </div>
+                                    <div class=" portlet-content-container">
+                                        <div class="portlet-body">
+                                            <style> .taglib-language-option {
+                                                background: none no-repeat 5px center;
+                                                padding-left: 25px;
+                                            }
+
+                                            .taglib-language-option-ar-SA {
+                                                background-image: url(https://sidjilcom.cnrc.dz/o/cnrc-public-theme/images/language/ar_SA.png);
+                                            }
+
+                                            .taglib-language-option-en-US {
+                                                background-image: url(https://sidjilcom.cnrc.dz/o/cnrc-public-theme/images/language/en_US.png);
+                                            }
+
+                                            .taglib-language-option-fr-FR {
+                                                background-image: url(https://sidjilcom.cnrc.dz/o/cnrc-public-theme/images/language/fr_FR.png);
+                                            } </style>
+                                            <form action="/c/portal/update_language?p_l_id=48&amp;redirect=%2Fgroup%2Fsidjilcom%2Frepertoire-des-commercants%3Fp_p_id%3Ddz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_mvcPath%3D%252FrecherchePP.jsp"
+                                                  class="form " data-fm-namespace=""
+                                                  id="_com_liferay_site_navigation_language_web_portlet_SiteNavigationLanguagePortlet_INSTANCE_LANGUAGE_SCREEN_fm"
+                                                  method="post"
+                                                  name="_com_liferay_site_navigation_language_web_portlet_SiteNavigationLanguagePortlet_INSTANCE_LANGUAGE_SCREEN_fm">
+                                                <input class="field form-control" id="formDate" name="formDate"
+                                                       type="hidden" value="1795729379282"/>
+                                                <div class="form-group input-select-wrapper"><select
+                                                        class="form-control"
+                                                        id="_com_liferay_site_navigation_language_web_portlet_SiteNavigationLanguagePortlet_INSTANCE_LANGUAGE_SCREEN_fm"
+                                                        name="languageId"
+                                                        onChange="_com_liferay_site_navigation_language_web_portlet_SiteNavigationLanguagePortlet_INSTANCE_LANGUAGE_SCREEN_changeLanguage();"
+                                                        title="Langue (Le changement de la valeur de ce champ rechargera la page.)">
+                                                    <option class="taglib-language-option taglib-language-option-ar-SA"
+                                                            value="ar_SA" lang="ar-SA"> العربية
+                                                    </option>
+                                                    <option class="taglib-language-option taglib-language-option-en-US"
+                                                            value="en_US" lang="en-US"> Anglais
+                                                    </option>
+                                                    <option class="taglib-language-option taglib-language-option-fr-FR"
+                                                            selected value="fr_FR" lang="fr-FR"> français
+                                                    </option>
+                                                </select></div>
+                                                <script>(function () {
+                                                    var select = document.getElementById("_com_liferay_site_navigation_language_web_portlet_SiteNavigationLanguagePortlet_INSTANCE_LANGUAGE_SCREEN_fm");
+                                                    if (select) ;
+                                                })();</script>
+                                            </form>
+                                            <script type="text/javascript">AUI().use("liferay-form", function (A) {
+                                                (function () {
+                                                    var $ = AUI.$;
+                                                    var _ = AUI._;
+                                                    Liferay.Form.register({
+                                                        id: "_com_liferay_site_navigation_language_web_portlet_SiteNavigationLanguagePortlet_INSTANCE_LANGUAGE_SCREEN_fm",
+                                                        fieldRules: [],
+                                                        validateOnBlur: true
+                                                    });
+                                                    var onDestroyPortlet = function (event) {
+                                                        if (event.portletId === "com_liferay_site_navigation_language_web_portlet_SiteNavigationLanguagePortlet_INSTANCE_LANGUAGE_SCREEN") delete Liferay.Form._INSTANCES["_com_liferay_site_navigation_language_web_portlet_SiteNavigationLanguagePortlet_INSTANCE_LANGUAGE_SCREEN_fm"]
+                                                    };
+                                                    Liferay.on("destroyPortlet", onDestroyPortlet);
+                                                    Liferay.fire("_com_liferay_site_navigation_language_web_portlet_SiteNavigationLanguagePortlet_INSTANCE_LANGUAGE_SCREEN_formReady", {formName: "_com_liferay_site_navigation_language_web_portlet_SiteNavigationLanguagePortlet_INSTANCE_LANGUAGE_SCREEN_fm"})
+                                                })()
+                                            });</script>
+                                            <script type="text/javascript">function _com_liferay_site_navigation_language_web_portlet_SiteNavigationLanguagePortlet_INSTANCE_LANGUAGE_SCREEN_changeLanguage() {
+                                                submitForm(document._com_liferay_site_navigation_language_web_portlet_SiteNavigationLanguagePortlet_INSTANCE_LANGUAGE_SCREEN_fm)
+                                            };</script>
+                                        </div>
+                                    </div>
+                                </div>
+                            </section>
+                        </div>
+                    </div>
+                    <div class="user-menu mx-3">
+                        <div class="portlet-boundary portlet-boundary_com_liferay_product_navigation_user_personal_bar_web_portlet_ProductNavigationUserPersonalBarPortlet_ portlet-static portlet-static-end portlet-decorate portlet-user-personal-bar "
+                             id="p_p_id_com_liferay_product_navigation_user_personal_bar_web_portlet_ProductNavigationUserPersonalBarPortlet_">
+                            <span id="p_com_liferay_product_navigation_user_personal_bar_web_portlet_ProductNavigationUserPersonalBarPortlet"></span>
+                            <span class="user-avatar-link"> <style
+                                    type="text/css">#clay_dropdown_portal .dropdown-menu-personal-menu {
+                                max-height: none
+                            }
+
+                            #clay_dropdown_portal .dropdown-menu-personal-menu .dropdown-item-indicator {
+                                padding-right: .5rem
+                            }
+
+                            div.personal-menu-dropdown .btn {
+                                border-radius: 5000px
+                            }
+
+                            div.personal-menu-dropdown .dropdown-item {
+                                color: #6b6c7e
+                            }</style> <div class="personal-menu-dropdown" id="jzyc_personal_menu_dropdown"> <button
+                                    aria-expanded="true" aria-haspopup="true" class="btn btn-unstyled dropdown-toggle"
+                                    id="jzyc_personal_menu_dropdown_toggle" ref="triggerButton" type="button"> <span
+                                    class="sticker sticker-lg"> <span class="inline-item"> <span
+                                    class="sticker sticker-circle sticker-light user-icon-color-9 sticker-lg"><span
+                                    class="inline-item"><svg class="lexicon-icon"><use
+                                    href="https://sidjilcom.cnrc.dz/o/cnrc-public-theme/images/lexicon/icons.svg#user"/></svg></span></span> </span> </span> </button> </div> <script
+                                    type="text/javascript">Liferay.Loader.require("metal-position/src/Position", "metal-dom/src/dom", "clay-dropdown/src/ClayDropdown", function (metalPositionSrcPosition, metalDomSrcDom, clayDropdownSrcClayDropdown) {
+                                (function () {
+                                    var metalPositionSrcPosition1 = metalPositionSrcPosition;
+                                    var dom = metalDomSrcDom;
+                                    var ClayDropdown = clayDropdownSrcClayDropdown;
+                                    (function () {
+                                        var $ = AUI.$;
+                                        var _ = AUI._;
+                                        var toggle = document.getElementById("jzyc_personal_menu_dropdown_toggle");
+                                        if (toggle) dom.once(toggle, "click", function (event) {
+                                            Liferay.Util.fetch("https://sidjilcom.cnrc.dz/group/sidjilcom/repertoire-des-commercants?p_p_id\x3dcom_liferay_product_navigation_personal_menu_web_internal_portlet_PersonalMenuPortlet\x26p_p_lifecycle\x3d2\x26p_p_resource_id\x3d%2Fget_personal_menu_items\x26p_p_cacheability\x3dcacheLevelPage\x26_com_liferay_product_navigation_personal_menu_web_internal_portlet_PersonalMenuPortlet_currentURL\x3d%2Fgroup%2Fsidjilcom%2Frepertoire-des-commercants%3Fp_p_id%3Ddz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_mvcPath%3D%252FrecherchePP.jsp\x26_com_liferay_product_navigation_personal_menu_web_internal_portlet_PersonalMenuPortlet_portletId\x3ddz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK\x26p_p_auth\x3dEhOXxmEt",
+                                                {method: "GET"}).then(function (response) {
+                                                return response.json()
+                                            }).then(function (personalMenuItems) {
+                                                var personalMenu = new ClayDropdown.default({
+                                                        element: "#jzyc_personal_menu_dropdown_toggle",
+                                                        events: {
+                                                            willAttach: function (event) {
+                                                                if (true) this.expanded = true;
+                                                                var toggleButton = this.element.querySelector("button");
+                                                                toggleButton.focus();
+                                                                var dropdown = this;
+                                                                this.refs.dropdown.refs.portal.on("menuExpanded", function (event) {
+                                                                    var Position = metalPositionSrcPosition.default;
+                                                                    var menu = this.element;
+                                                                    var menuRegion = Position.getRegion(menu);
+                                                                    if (menuRegion.top < 0) {
+                                                                        var body = document.querySelector("body");
+                                                                        var bodyRegion = Position.getRegion(body);
+                                                                        menu.style.top = bodyRegion.top + "px"
+                                                                    }
+                                                                });
+                                                                this.refs.dropdown.refs.portal.on("rendered", function (event) {
+                                                                    if (dropdown.expanded) {
+                                                                        this.element.classList.add("dropdown-menu-personal-menu");
+                                                                        this.element.classList.remove("dropdown-menu-indicator-start");
+                                                                        this.emit("menuExpanded", event)
+                                                                    }
+                                                                })
+                                                            }
+                                                        },
+                                                        items: personalMenuItems,
+                                                        itemsIconAlignment: "right",
+                                                        label: toggle.innerHTML,
+                                                        showToggleIcon: false,
+                                                        spritemap: "https://sidjilcom.cnrc.dz/o/cnrc-public-theme/images/clay/icons.svg"
+                                                    },
+                                                    "#jzyc_personal_menu_dropdown");
+                                                Liferay.once("beforeNavigate", function (event) {
+                                                    personalMenu.refs.dropdown.refs.portal.detach()
+                                                })
+                                            })
+                                        })
+                                    })()
+                                })()
+                            });</script> </span></div>
+                    </div>
+                </div>
+                <div class="d-flex">
+                    <div class="header-search mx-4"></div>
+                    <div class="header-social d-flex">
+                        <div class="portlet-boundary portlet-boundary_com_liferay_journal_content_web_portlet_JournalContentPortlet_ portlet-static portlet-static-end portlet-decorate portlet-journal-content "
+                             id="p_p_id_com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_SOCIAL_MEDIA_SCREEN_">
+                            <span id="p_com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_SOCIAL_MEDIA_SCREEN"></span>
+                            <section class="portlet"
+                                     id="portlet_com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_SOCIAL_MEDIA_SCREEN">
+                                <div class="portlet-content">
+                                    <div class="autofit-float autofit-row portlet-header">
+                                        <div class="autofit-col autofit-col-expand"><h2 class="portlet-title-text">
+                                            SOCIAL MEDIA FACEBOOK</h2></div>
+                                        <div class="autofit-col autofit-col-end">
+                                            <div class="autofit-section">
+                                                <div class="visible-interaction">
+                                                    <div class="dropdown lfr-icon-menu btn btn-monospaced btn-sm"><a
+                                                            class="direction-left-side dropdown-toggle icon-monospaced "
+                                                            href="javascript:;"
+                                                            id="_com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_SOCIAL_MEDIA_SCREEN_kldx___menu"
+                                                            title="Options de contenu web"> <span id="jbfs____"><svg
+                                                            class="lexicon-icon lexicon-icon-ellipsis-v"
+                                                            focusable="false" role="presentation"><use
+                                                            data-href="https://sidjilcom.cnrc.dz/o/cnrc-public-theme/images/lexicon/icons.svg#ellipsis-v"></use></svg></span>
+                                                    </a>
+                                                        <script type="text/javascript">AUI().use("liferay-menu", function (A) {
+                                                            (function () {
+                                                                var $ = AUI.$;
+                                                                var _ = AUI._;
+                                                                Liferay.Menu.register("_com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_SOCIAL_MEDIA_SCREEN_kldx___menu")
+                                                            })()
+                                                        });</script>
+                                                        <ul class="dropdown-menu dropdown-menu-left-side">
+                                                            <li class="" role="presentation"><a
+                                                                    href="https://sidjilcom.cnrc.dz/group/sidjilcom/~/control_panel/manage?p_p_id=com_liferay_journal_web_portlet_JournalPortlet&amp;p_p_lifecycle=0&amp;p_p_state=maximized&amp;p_p_mode=view&amp;_com_liferay_journal_web_portlet_JournalPortlet_mvcPath=%2Fedit_ddm_template.jsp&amp;_com_liferay_journal_web_portlet_JournalPortlet_redirect=%2Fgroup%2Fsidjilcom%2Frepertoire-des-commercants%3Fp_p_id%3Ddz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_mvcPath%3D%252FrecherchePP.jsp&amp;_com_liferay_journal_web_portlet_JournalPortlet_ddmTemplateId=40406&amp;p_p_auth=ViMOe9PG"
+                                                                    target="_self" class=" lfr-icon-item taglib-icon"
+                                                                    id="_com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_SOCIAL_MEDIA_SCREEN_editTemplateIcon"
+                                                                    role="menuitem"> <span class="taglib-text-icon">Modifier le modèle de document</span>
+                                                            </a></li>
+                                                        </ul>
+                                                    </div>
+                                                    <script type="text/javascript">AUI().use("liferay-menu", function (A) {
+                                                        (function () {
+                                                            var $ = AUI.$;
+                                                            var _ = AUI._;
+                                                            Liferay.Menu.handleFocus("#_com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_SOCIAL_MEDIA_SCREEN_kldx___menumenu")
+                                                        })()
+                                                    });</script>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class=" portlet-content-container">
+                                        <div class="portlet-body">
+                                            <div class="" data-fragments-editor-item-id="20401-17840703"
+                                                 data-fragments-editor-item-type="fragments-editor-mapped-item">
+                                                <div class="journal-content-article " data-analytics-asset-id="17840701"
+                                                     data-analytics-asset-title="SOCIAL MEDIA FACEBOOK"
+                                                     data-analytics-asset-type="web-content">
+                                                    <div class="d-flex"><a class="icon-facebook-sign social mx-2"
+                                                                           href="https://www.facebook.com/CNRCDZ?ref=br_rs"> </a>
+                                                        <a class="icon-twitter social mx-2"
+                                                           href="https://twitter.com/cnrc_info"> </a> <a
+                                                                class="icon-youtube social mx-2"
+                                                                href="https://www.youtube.com/channel/UCoNyGF7zYX1_FBlJ_wSoETQ"> </a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </section>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <nav class="sort-pages modify-pages navbar navbar-expand-xl navbar-dark" id="navigation" role="navigation"><a
+                class="navbar-brand" href="#">CNRC</a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent"
+                    aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"><span
+                    class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav mr-auto">
+                    <li class=" nav-item active mx-3" id="layout_2" role="presentation"><a class="nav-link"
+                                                                                           aria-labelledby="layout_2"
+                                                                                           href="https://sidjilcom.cnrc.dz/group/sidjilcom/mon-tableau-de-bord"
+                                                                                           role="menuitem">Mon tableau
+                        de bord</a></li>
+                    <li class=" nav-item active mx-3" id="layout_3" role="presentation"><a class="nav-link"
+                                                                                           aria-labelledby="layout_3"
+                                                                                           href="https://sidjilcom.cnrc.dz/web/sidjilcom"
+                                                                                           role="menuitem">Accueil</a>
+                    </li>
+                    <li class=" nav-item active mx-3" id="layout_4" role="presentation"><a class="nav-link"
+                                                                                           aria-labelledby="layout_4"
+                                                                                           href="https://sidjilcom.cnrc.dz/group/sidjilcom/social-account-deposit"
+                                                                                           role="menuitem">Dépôt des
+                        comptes sociaux</a></li>
+                    <li class=" nav-item active mx-3" id="layout_6" role="presentation"><a class="nav-link"
+                                                                                           aria-labelledby="layout_6"
+                                                                                           href="https://sidjilcom.cnrc.dz/group/sidjilcom/chahada"
+                                                                                           role="menuitem">Chahada</a>
+                    </li>
+                    <li class=" nav-item active mx-3" id="layout_8" role="presentation"><a class="nav-link"
+                                                                                           aria-labelledby="layout_8"
+                                                                                           href="https://sidjilcom.cnrc.dz/group/sidjilcom/poster-votre-requ%C3%AAte"
+                                                                                           role="menuitem">Poster votre
+                        requête</a></li>
+                    <li class=" nav-item active mx-3" id="layout_9" role="presentation"><a class="nav-link"
+                                                                                           aria-labelledby="layout_9"
+                                                                                           href="https://sidjilcom.cnrc.dz/group/sidjilcom/prendre_rendez-vous"
+                                                                                           role="menuitem">Prendre un
+                        Rendez-vous</a></li>
+                    <li class=" nav-item active mx-3" id="layout_51" role="presentation"><a class="nav-link"
+                                                                                            aria-labelledby="layout_51"
+                                                                                            href="https://sidjilcom.cnrc.dz/group/sidjilcom/beneficiaire"
+                                                                                            role="menuitem">Beneficiaire</a>
+                    </li>
+                    <li class="nav-item mx-3 mobile-compenent"><a class="nav-link" href="#contact-us">
+                        Contactez-nous </a></li>
+                    <li class="language-site nav-item mx-4 mobile-compenent mt-2">
+                        <div class="portlet-boundary portlet-boundary_com_liferay_site_navigation_language_web_portlet_SiteNavigationLanguagePortlet_ portlet-static portlet-static-end portlet-decorate portlet-language "
+                             id="p_p_id_com_liferay_site_navigation_language_web_portlet_SiteNavigationLanguagePortlet_INSTANCE_LANGUAGE_MOBILE_">
+                            <span id="p_com_liferay_site_navigation_language_web_portlet_SiteNavigationLanguagePortlet_INSTANCE_LANGUAGE_MOBILE"></span>
+                            <section class="portlet"
+                                     id="portlet_com_liferay_site_navigation_language_web_portlet_SiteNavigationLanguagePortlet_INSTANCE_LANGUAGE_MOBILE">
+                                <div class="portlet-content">
+                                    <div class="autofit-float autofit-row portlet-header">
+                                        <div class="autofit-col autofit-col-expand"><h2 class="portlet-title-text">
+                                            Sélecteur de Langue</h2></div>
+                                        <div class="autofit-col autofit-col-end">
+                                            <div class="autofit-section"></div>
+                                        </div>
+                                    </div>
+                                    <div class=" portlet-content-container">
+                                        <div class="portlet-body">
+                                            <style> .taglib-language-option {
+                                                background: none no-repeat 5px center;
+                                                padding-left: 25px;
+                                            }
+
+                                            .taglib-language-option-ar-SA {
+                                                background-image: url(https://sidjilcom.cnrc.dz/o/cnrc-public-theme/images/language/ar_SA.png);
+                                            }
+
+                                            .taglib-language-option-en-US {
+                                                background-image: url(https://sidjilcom.cnrc.dz/o/cnrc-public-theme/images/language/en_US.png);
+                                            }
+
+                                            .taglib-language-option-fr-FR {
+                                                background-image: url(https://sidjilcom.cnrc.dz/o/cnrc-public-theme/images/language/fr_FR.png);
+                                            } </style>
+                                            <form action="/c/portal/update_language?p_l_id=48&amp;redirect=%2Fgroup%2Fsidjilcom%2Frepertoire-des-commercants%3Fp_p_id%3Ddz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_mvcPath%3D%252FrecherchePP.jsp"
+                                                  class="form " data-fm-namespace=""
+                                                  id="_com_liferay_site_navigation_language_web_portlet_SiteNavigationLanguagePortlet_INSTANCE_LANGUAGE_MOBILE_fm"
+                                                  method="post"
+                                                  name="_com_liferay_site_navigation_language_web_portlet_SiteNavigationLanguagePortlet_INSTANCE_LANGUAGE_MOBILE_fm">
+                                                <input class="field form-control" id="formDate" name="formDate"
+                                                       type="hidden" value="1795729379316"/>
+                                                <div class="form-group input-select-wrapper"><select
+                                                        class="form-control"
+                                                        id="_com_liferay_site_navigation_language_web_portlet_SiteNavigationLanguagePortlet_INSTANCE_LANGUAGE_MOBILE_fm"
+                                                        name="languageId"
+                                                        onChange="_com_liferay_site_navigation_language_web_portlet_SiteNavigationLanguagePortlet_INSTANCE_LANGUAGE_MOBILE_changeLanguage();"
+                                                        title="Langue (Le changement de la valeur de ce champ rechargera la page.)">
+                                                    <option class="taglib-language-option taglib-language-option-ar-SA"
+                                                            value="ar_SA" lang="ar-SA"> العربية
+                                                    </option>
+                                                    <option class="taglib-language-option taglib-language-option-en-US"
+                                                            value="en_US" lang="en-US"> Anglais
+                                                    </option>
+                                                    <option class="taglib-language-option taglib-language-option-fr-FR"
+                                                            selected value="fr_FR" lang="fr-FR"> français
+                                                    </option>
+                                                </select></div>
+                                                <script>(function () {
+                                                    var select = document.getElementById("_com_liferay_site_navigation_language_web_portlet_SiteNavigationLanguagePortlet_INSTANCE_LANGUAGE_MOBILE_fm");
+                                                    if (select) ;
+                                                })();</script>
+                                            </form>
+                                            <script type="text/javascript">AUI().use("liferay-form", function (A) {
+                                                (function () {
+                                                    var $ = AUI.$;
+                                                    var _ = AUI._;
+                                                    Liferay.Form.register({
+                                                        id: "_com_liferay_site_navigation_language_web_portlet_SiteNavigationLanguagePortlet_INSTANCE_LANGUAGE_MOBILE_fm",
+                                                        fieldRules: [],
+                                                        validateOnBlur: true
+                                                    });
+                                                    var onDestroyPortlet = function (event) {
+                                                        if (event.portletId === "com_liferay_site_navigation_language_web_portlet_SiteNavigationLanguagePortlet_INSTANCE_LANGUAGE_MOBILE") delete Liferay.Form._INSTANCES["_com_liferay_site_navigation_language_web_portlet_SiteNavigationLanguagePortlet_INSTANCE_LANGUAGE_MOBILE_fm"]
+                                                    };
+                                                    Liferay.on("destroyPortlet", onDestroyPortlet);
+                                                    Liferay.fire("_com_liferay_site_navigation_language_web_portlet_SiteNavigationLanguagePortlet_INSTANCE_LANGUAGE_MOBILE_formReady", {formName: "_com_liferay_site_navigation_language_web_portlet_SiteNavigationLanguagePortlet_INSTANCE_LANGUAGE_MOBILE_fm"})
+                                                })()
+                                            });</script>
+                                            <script type="text/javascript">function _com_liferay_site_navigation_language_web_portlet_SiteNavigationLanguagePortlet_INSTANCE_LANGUAGE_MOBILE_changeLanguage() {
+                                                submitForm(document._com_liferay_site_navigation_language_web_portlet_SiteNavigationLanguagePortlet_INSTANCE_LANGUAGE_MOBILE_fm)
+                                            };</script>
+                                        </div>
+                                    </div>
+                                </div>
+                            </section>
+                        </div>
+                    </li>
+                    <div class="header-social mobile-compenent mx-3">
+                        <div class="portlet-boundary portlet-boundary_com_liferay_journal_content_web_portlet_JournalContentPortlet_ portlet-static portlet-static-end portlet-decorate portlet-journal-content "
+                             id="p_p_id_com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_SOCIAL_MEDIA_MOBILE_">
+                            <span id="p_com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_SOCIAL_MEDIA_MOBILE"></span>
+                            <section class="portlet"
+                                     id="portlet_com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_SOCIAL_MEDIA_MOBILE">
+                                <div class="portlet-content">
+                                    <div class="autofit-float autofit-row portlet-header">
+                                        <div class="autofit-col autofit-col-expand"><h2 class="portlet-title-text">
+                                            SOCIAL MEDIA</h2></div>
+                                        <div class="autofit-col autofit-col-end">
+                                            <div class="autofit-section">
+                                                <div class="visible-interaction">
+                                                    <div class="dropdown lfr-icon-menu btn btn-monospaced btn-sm"><a
+                                                            class="direction-left-side dropdown-toggle icon-monospaced "
+                                                            href="javascript:;"
+                                                            id="_com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_SOCIAL_MEDIA_MOBILE_tiym___menu"
+                                                            title="Options de contenu web"> <span id="uvlz____"><svg
+                                                            class="lexicon-icon lexicon-icon-ellipsis-v"
+                                                            focusable="false" role="presentation"><use
+                                                            data-href="https://sidjilcom.cnrc.dz/o/cnrc-public-theme/images/lexicon/icons.svg#ellipsis-v"></use></svg></span>
+                                                    </a>
+                                                        <script type="text/javascript">AUI().use("liferay-menu", function (A) {
+                                                            (function () {
+                                                                var $ = AUI.$;
+                                                                var _ = AUI._;
+                                                                Liferay.Menu.register("_com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_SOCIAL_MEDIA_MOBILE_tiym___menu")
+                                                            })()
+                                                        });</script>
+                                                        <ul class="dropdown-menu dropdown-menu-left-side">
+                                                            <li class="" role="presentation"><a
+                                                                    href="https://sidjilcom.cnrc.dz/group/sidjilcom/~/control_panel/manage?p_p_id=com_liferay_journal_web_portlet_JournalPortlet&amp;p_p_lifecycle=0&amp;p_p_state=maximized&amp;p_p_mode=view&amp;_com_liferay_journal_web_portlet_JournalPortlet_mvcPath=%2Fedit_ddm_template.jsp&amp;_com_liferay_journal_web_portlet_JournalPortlet_redirect=%2Fgroup%2Fsidjilcom%2Frepertoire-des-commercants%3Fp_p_id%3Ddz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_mvcPath%3D%252FrecherchePP.jsp&amp;_com_liferay_journal_web_portlet_JournalPortlet_ddmTemplateId=40406&amp;p_p_auth=ViMOe9PG"
+                                                                    target="_self" class=" lfr-icon-item taglib-icon"
+                                                                    id="_com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_SOCIAL_MEDIA_MOBILE_editTemplateIcon"
+                                                                    role="menuitem"> <span class="taglib-text-icon">Modifier le modèle de document</span>
+                                                            </a></li>
+                                                        </ul>
+                                                    </div>
+                                                    <script type="text/javascript">AUI().use("liferay-menu", function (A) {
+                                                        (function () {
+                                                            var $ = AUI.$;
+                                                            var _ = AUI._;
+                                                            Liferay.Menu.handleFocus("#_com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_SOCIAL_MEDIA_MOBILE_tiym___menumenu")
+                                                        })()
+                                                    });</script>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class=" portlet-content-container">
+                                        <div class="portlet-body">
+                                            <div class="" data-fragments-editor-item-id="20401-40870"
+                                                 data-fragments-editor-item-type="fragments-editor-mapped-item">
+                                                <div class="journal-content-article " data-analytics-asset-id="59000"
+                                                     data-analytics-asset-title="SOCIAL MEDIA"
+                                                     data-analytics-asset-type="web-content">
+                                                    <div class="d-flex"><a class="icon-facebook social mx-2"
+                                                                           href="https://www.facebook.com/CNRCDZ?ref=br_rs"> </a>
+                                                        <a class="icon-twitter social mx-2"
+                                                           href="https://twitter.com/cnrc_info"> </a> <a
+                                                                class="icon-youtube social mx-2"
+                                                                href="https://www.youtube.com/channel/UCoNyGF7zYX1_FBlJ_wSoETQ"> </a>
+                                                        <a class="icon-instagram social mx-2"
+                                                           href="https://www.instagram.com/registre.du.commerce/?hl=fr"> </a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </section>
+                        </div>
+                    </div>
+                    <div class="user-menu mobile-compenent">
+                        <div class="portlet-boundary portlet-boundary_com_liferay_product_navigation_user_personal_bar_web_portlet_ProductNavigationUserPersonalBarPortlet_ portlet-static portlet-static-end portlet-decorate portlet-user-personal-bar "
+                             id="p_p_id_com_liferay_product_navigation_user_personal_bar_web_portlet_ProductNavigationUserPersonalBarPortlet_">
+                            <span id="p_com_liferay_product_navigation_user_personal_bar_web_portlet_ProductNavigationUserPersonalBarPortlet"></span>
+                            <span class="user-avatar-link"> <style
+                                    type="text/css">#clay_dropdown_portal .dropdown-menu-personal-menu {
+                                max-height: none
+                            }
+
+                            #clay_dropdown_portal .dropdown-menu-personal-menu .dropdown-item-indicator {
+                                padding-right: .5rem
+                            }
+
+                            div.personal-menu-dropdown .btn {
+                                border-radius: 5000px
+                            }
+
+                            div.personal-menu-dropdown .dropdown-item {
+                                color: #6b6c7e
+                            }</style> <div class="personal-menu-dropdown" id="cdmm_personal_menu_dropdown"> <button
+                                    aria-expanded="true" aria-haspopup="true" class="btn btn-unstyled dropdown-toggle"
+                                    id="cdmm_personal_menu_dropdown_toggle" ref="triggerButton" type="button"> <span
+                                    class="sticker sticker-lg"> <span class="inline-item"> <span
+                                    class="sticker sticker-circle sticker-light user-icon-color-9 sticker-lg"><span
+                                    class="inline-item"><svg class="lexicon-icon"><use
+                                    href="https://sidjilcom.cnrc.dz/o/cnrc-public-theme/images/lexicon/icons.svg#user"/></svg></span></span> </span> </span> </button> </div> <script
+                                    type="text/javascript">Liferay.Loader.require("metal-position/src/Position", "metal-dom/src/dom", "clay-dropdown/src/ClayDropdown", function (metalPositionSrcPosition, metalDomSrcDom, clayDropdownSrcClayDropdown) {
+                                (function () {
+                                    var metalPositionSrcPosition1 = metalPositionSrcPosition;
+                                    var dom = metalDomSrcDom;
+                                    var ClayDropdown = clayDropdownSrcClayDropdown;
+                                    (function () {
+                                        var $ = AUI.$;
+                                        var _ = AUI._;
+                                        var toggle = document.getElementById("cdmm_personal_menu_dropdown_toggle");
+                                        if (toggle) dom.once(toggle, "click", function (event) {
+                                            Liferay.Util.fetch("https://sidjilcom.cnrc.dz/group/sidjilcom/repertoire-des-commercants?p_p_id\x3dcom_liferay_product_navigation_personal_menu_web_internal_portlet_PersonalMenuPortlet\x26p_p_lifecycle\x3d2\x26p_p_resource_id\x3d%2Fget_personal_menu_items\x26p_p_cacheability\x3dcacheLevelPage\x26_com_liferay_product_navigation_personal_menu_web_internal_portlet_PersonalMenuPortlet_currentURL\x3d%2Fgroup%2Fsidjilcom%2Frepertoire-des-commercants%3Fp_p_id%3Ddz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_mvcPath%3D%252FrecherchePP.jsp\x26_com_liferay_product_navigation_personal_menu_web_internal_portlet_PersonalMenuPortlet_portletId\x3ddz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK\x26p_p_auth\x3dEhOXxmEt",
+                                                {method: "GET"}).then(function (response) {
+                                                return response.json()
+                                            }).then(function (personalMenuItems) {
+                                                var personalMenu = new ClayDropdown.default({
+                                                        element: "#cdmm_personal_menu_dropdown_toggle",
+                                                        events: {
+                                                            willAttach: function (event) {
+                                                                if (true) this.expanded = true;
+                                                                var toggleButton = this.element.querySelector("button");
+                                                                toggleButton.focus();
+                                                                var dropdown = this;
+                                                                this.refs.dropdown.refs.portal.on("menuExpanded", function (event) {
+                                                                    var Position = metalPositionSrcPosition.default;
+                                                                    var menu = this.element;
+                                                                    var menuRegion = Position.getRegion(menu);
+                                                                    if (menuRegion.top < 0) {
+                                                                        var body = document.querySelector("body");
+                                                                        var bodyRegion = Position.getRegion(body);
+                                                                        menu.style.top = bodyRegion.top + "px"
+                                                                    }
+                                                                });
+                                                                this.refs.dropdown.refs.portal.on("rendered", function (event) {
+                                                                    if (dropdown.expanded) {
+                                                                        this.element.classList.add("dropdown-menu-personal-menu");
+                                                                        this.element.classList.remove("dropdown-menu-indicator-start");
+                                                                        this.emit("menuExpanded", event)
+                                                                    }
+                                                                })
+                                                            }
+                                                        },
+                                                        items: personalMenuItems,
+                                                        itemsIconAlignment: "right",
+                                                        label: toggle.innerHTML,
+                                                        showToggleIcon: false,
+                                                        spritemap: "https://sidjilcom.cnrc.dz/o/cnrc-public-theme/images/clay/icons.svg"
+                                                    },
+                                                    "#cdmm_personal_menu_dropdown");
+                                                Liferay.once("beforeNavigate", function (event) {
+                                                    personalMenu.refs.dropdown.refs.portal.detach()
+                                                })
+                                            })
+                                        })
+                                    })()
+                                })()
+                            });</script> </span></div>
+                    </div>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <section id="content"><h2 class="hide-accessible" role="heading" aria-level="1">Recherche Commerçant Simple -
+        Sidjilcom</h2>
+        <div class="columns-1" id="main-content" role="main">
+            <div class="portlet-layout row">
+                <div class="col-md-12 portlet-column portlet-column-only" id="column-1">
+                    <div class="portlet-dropzone portlet-column-content portlet-column-content-only"
+                         id="layout-column_column-1">
+                        <div class="portlet-boundary portlet-boundary_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_ portlet-static portlet-static-end portlet-decorate "
+                             id="p_p_id_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_">
+                            <span id="p_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK"></span>
+                            <section class="portlet"
+                                     id="portlet_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK">
+                                <div class="portlet-content">
+                                    <div class="autofit-float autofit-row portlet-header">
+                                        <div class="autofit-col autofit-col-expand"><h2 class="portlet-title-text">
+                                            RechercheDetaillee</h2></div>
+                                        <div class="autofit-col autofit-col-end">
+                                            <div class="autofit-section"></div>
+                                        </div>
+                                    </div>
+                                    <div class=" portlet-content-container">
+                                        <div class="portlet-body"> <!DOCTYPE html>
+                                            <html>
+                                            <head>
+                                                <meta charset="ISO-8859-1">
+                                            </head>
+                                            <body>
+                                            <div class="global">
+                                                <div class="row"><span class="title-span"> Mise &agrave; jour effectuée le 23-11-2026</span>
+                                                </div>
+                                                <div class="row">
+                                                    <div class="alert alert-secondary" role="alert"><span
+                                                            class="text-span"> Cette fonctionnalité vous permet d’effectuer des recherches dans la banque de données nationale des entreprises (Commer&ccedil;ant personne physique et morale) au moyen de différents crit&egrave;res, tel que : N&deg; RC, nom&prénom, raison sociale, wilaya, …</span>
+                                                    </div>
+                                                </div>
+                                                <form action="https://sidjilcom.cnrc.dz/group/sidjilcom/repertoire-des-commercants?p_p_id=dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK&amp;p_p_lifecycle=1&amp;p_p_state=normal&amp;p_p_mode=view&amp;_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_javax.portlet.action=action&amp;p_auth=HG0Sie51"
+                                                      class="form "
+                                                      data-fm-namespace="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_"
+                                                      id="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_fm"
+                                                      method="post"
+                                                      name="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_fm">
+                                                    <input class="field form-control"
+                                                           id="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_formDate"
+                                                           name="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_formDate"
+                                                           type="hidden" value="1795729379197"/>
+                                                    <fieldset>
+                                                        <legend>Recherche par les informations du commerce :</legend>
+                                                        <div class="row">
+                                                            <div class="col-md-6" style="direction: ltr;"><span
+                                                                    style="font-weight: 500; font-size: 14px;">Numéro d'inscription </span>
+                                                            </div>
+                                                        </div>
+                                                        <div class="row">
+                                                            <div class="col-md-12 col-sm-12 " style="direction: ltr;">
+                                                                <div class="row">
+                                                                    <div class="col-xl-1 col-md-2">
+                                                                        <div class="form-group input-text-wrapper">
+                                                                            <input class="field form-control"
+                                                                                   id="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_nrc1"
+                                                                                   name="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_nrc1"
+                                                                                   title="nrc1" type="text" value=""
+                                                                                   inputmode="numeric" maxlength="2"
+                                                                                   pattern="[0-9]*"/></div>
+                                                                    </div>
+                                                                    <div class="col-xl-1 col-md-2 ">
+                                                                        <div class="form-group input-select-wrapper">
+                                                                            <select class="form-control"
+                                                                                    id="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_nrc2"
+                                                                                    name="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_nrc2"
+                                                                                    title="nrc2">
+                                                                                <option class="" value="-1"></option>
+                                                                                <option class="" value="A"> أ</option>
+                                                                                <option class="" value="A"> د</option>
+                                                                                <option class="" value="A"> و1</option>
+                                                                            </select></div>
+                                                                        <script>(function () {
+                                                                            var select = document.getElementById("_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_nrc2");
+                                                                            if (select) ;
+                                                                        })();</script>
+                                                                    </div>
+                                                                    <div class="col-xl-2 col-md-3">
+                                                                        <div class="form-group input-text-wrapper">
+                                                                            <input class="field form-control"
+                                                                                   id="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_nrc3"
+                                                                                   name="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_nrc3"
+                                                                                   title="nrc3" type="text" value=""
+                                                                                   inputmode="numeric" maxlength="7"
+                                                                                   pattern="[0-9]*"/></div>
+                                                                    </div>
+                                                                    /
+                                                                    <div class="col-xl-1 col-md-2">
+                                                                        <div class="form-group input-text-wrapper">
+                                                                            <input class="field form-control"
+                                                                                   id="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_nrc4"
+                                                                                   name="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_nrc4"
+                                                                                   title="nrc4" type="text" value=""
+                                                                                   maxlength="2"/></div>
+                                                                    </div>
+                                                                    -
+                                                                    <div class="col-xl-1 col-md-2">
+                                                                        <div class="form-group input-select-wrapper">
+                                                                            <select class="form-control"
+                                                                                    id="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_nrc5"
+                                                                                    name="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_nrc5"
+                                                                                    title="nrc5">
+                                                                                <option class="" value="-1"></option>
+                                                                                <option class="" value="01"> 01</option>
+                                                                                <option class="" value="02"> 02</option>
+                                                                                <option class="" value="03"> 03</option>
+                                                                                <option class="" value="04"> 04</option>
+                                                                                <option class="" value="05"> 05</option>
+                                                                                <option class="" value="06"> 06</option>
+                                                                                <option class="" value="07"> 07</option>
+                                                                                <option class="" value="08"> 08</option>
+                                                                                <option class="" value="09"> 09</option>
+                                                                                <option class="" value="10"> 10</option>
+                                                                                <option class="" value="11"> 11</option>
+                                                                                <option class="" value="12"> 12</option>
+                                                                                <option class="" value="13"> 13</option>
+                                                                                <option class="" value="14"> 14</option>
+                                                                                <option class="" value="15"> 15</option>
+                                                                                <option class="" value="16"> 16</option>
+                                                                                <option class="" value="17"> 17</option>
+                                                                                <option class="" value="18"> 18</option>
+                                                                                <option class="" value="19"> 19</option>
+                                                                                <option class="" value="20"> 20</option>
+                                                                                <option class="" value="21"> 21</option>
+                                                                                <option class="" value="22"> 22</option>
+                                                                                <option class="" value="23"> 23</option>
+                                                                                <option class="" value="24"> 24</option>
+                                                                                <option class="" value="25"> 25</option>
+                                                                                <option class="" value="26"> 26</option>
+                                                                                <option class="" value="27"> 27</option>
+                                                                                <option class="" value="28"> 28</option>
+                                                                                <option class="" value="29"> 29</option>
+                                                                                <option class="" value="30"> 30</option>
+                                                                                <option class="" value="31"> 31</option>
+                                                                                <option class="" value="32"> 32</option>
+                                                                                <option class="" value="33"> 33</option>
+                                                                                <option class="" value="34"> 34</option>
+                                                                                <option class="" value="35"> 35</option>
+                                                                                <option class="" value="36"> 36</option>
+                                                                                <option class="" value="37"> 37</option>
+                                                                                <option class="" value="38"> 38</option>
+                                                                                <option class="" value="39"> 39</option>
+                                                                                <option class="" value="40"> 40</option>
+                                                                                <option class="" value="41"> 41</option>
+                                                                                <option class="" value="42"> 42</option>
+                                                                                <option class="" value="43"> 43</option>
+                                                                                <option class="" value="44"> 44</option>
+                                                                                <option class="" value="45"> 45</option>
+                                                                                <option class="" value="46"> 46</option>
+                                                                                <option class="" value="47"> 47</option>
+                                                                                <option class="" value="48"> 48</option>
+                                                                                <option class="" value="49"> 49</option>
+                                                                                <option class="" value="50"> 50</option>
+                                                                                <option class="" value="51"> 51</option>
+                                                                                <option class="" value="52"> 52</option>
+                                                                                <option class="" value="53"> 53</option>
+                                                                                <option class="" value="54"> 54</option>
+                                                                                <option class="" value="55"> 55</option>
+                                                                                <option class="" value="56"> 56</option>
+                                                                                <option class="" value="57"> 57</option>
+                                                                                <option class="" value="58"> 58</option>
+                                                                            </select></div>
+                                                                        <script>(function () {
+                                                                            var select = document.getElementById("_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_nrc5");
+                                                                            if (select) ;
+                                                                        })();</script>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="row">
+                                                                    <div class="col-md-12"><span
+                                                                            id="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_nrcNumMsg"
+                                                                            style="display:none;color:#c00;font-size:12px;"> Seuls les chiffres sont autorisés dans ce champ. </span>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="row">
+                                                            <div class="col-md-6 col-sm-12 max-size-list">
+                                                                <div class="form-group input-text-wrapper"><label
+                                                                        class="control-label"
+                                                                        for="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_wilcom">
+                                                                    Commune/Wilaya d'inscription : </label> <input
+                                                                        class="field form-control"
+                                                                        id="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_wilcom"
+                                                                        name="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_wilcom"
+                                                                        type="text" value=""/></div>
+                                                            </div>
+                                                            <div class="col-md-6 col-sm-12">
+                                                                <div class="form-group input-text-wrapper"><label
+                                                                        class="control-label"
+                                                                        for="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_nom_com">
+                                                                    Nom Commercial </label> <input
+                                                                        class="field form-control"
+                                                                        id="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_nom_com"
+                                                                        name="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_nom_com"
+                                                                        type="text" value=""/></div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="row">
+                                                            <div class="col-md-6 col-sm-12">
+                                                                <div class="form-group input-select-wrapper"><label
+                                                                        class="control-label"
+                                                                        for="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_secteur">
+                                                                    Sécteur d'Activite </label> <select
+                                                                        class="form-control"
+                                                                        id="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_secteur"
+                                                                        name="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_secteur">
+                                                                    <option class="" value="-1"> --Selectionnez--
+                                                                    </option>
+                                                                    <option class="" value="1"> Production De Biens
+                                                                    </option>
+                                                                    <option class="" value="2"> Entreprise De Production
+                                                                        Artisanale
+                                                                    </option>
+                                                                    <option class="" value="3"> Distribution En Gros
+                                                                    </option>
+                                                                    <option class="" value="4"> Importation Pour La
+                                                                        Revente En L&#039;Etat
+                                                                    </option>
+                                                                    <option class="" value="5"> Distribution En Detail
+                                                                        (Sedentaires Et Non Sedentaires)
+                                                                    </option>
+                                                                    <option class="" value="6"> Services</option>
+                                                                    <option class="" value="7"> Exportation</option>
+                                                                </select></div>
+                                                                <script>(function () {
+                                                                    var select = document.getElementById("_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_secteur");
+                                                                    if (select) ;
+                                                                })();</script>
+                                                            </div>
+                                                            <div class="col-md-6 col-sm-12 max-size-list">
+                                                                <div class="form-group input-text-wrapper"><label
+                                                                        class="control-label"
+                                                                        for="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_activite">
+                                                                    Activité </label> <input class="field form-control"
+                                                                                             id="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_activite"
+                                                                                             name="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_activite"
+                                                                                             type="text" value=""/>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="row">
+                                                            <div class="col-md-6 col-sm-12">
+                                                                <div class="form-group input-text-wrapper"><label
+                                                                        class="control-label"
+                                                                        for="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_deb_immat">
+                                                                    Periode d'inscription: Du </label> <input
+                                                                        class="field form-control"
+                                                                        id="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_deb_immat"
+                                                                        name="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_deb_immat"
+                                                                        type="date" value=""/></div>
+                                                            </div>
+                                                            <div class="col-md-6 col-sm-12">
+                                                                <div class="form-group input-text-wrapper"><label
+                                                                        class="control-label"
+                                                                        for="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_fin_immat">
+                                                                    Au </label> <input class="field form-control"
+                                                                                       id="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_fin_immat"
+                                                                                       name="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_fin_immat"
+                                                                                       type="date" value=""/></div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="row">
+                                                            <div class="col-md-6 col-sm-12">
+                                                                <div><label>Conformite Registre de Commerce</label>
+                                                                </div>
+                                                                <div class="row">
+                                                                    <div class="col-md-6">
+                                                                        <div class="radio"><label
+                                                                                for="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_CRCE">
+                                                                            <input class="field"
+                                                                                   id="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_CRCE"
+                                                                                   name="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_CRCE"
+                                                                                   type="radio" value="1"/> Oui </label>
+                                                                        </div>
+                                                                    </div>
+                                                                    <div class="col-md-6">
+                                                                        <div class="radio"><label
+                                                                                for="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_CRCE">
+                                                                            <input class="field"
+                                                                                   id="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_CRCE"
+                                                                                   name="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_CRCE"
+                                                                                   type="radio" value="0"/> Non </label>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="col-md-6 col-sm-12">
+                                                                <div><label>Etat Commercant</label></div>
+                                                                <div class="row">
+                                                                    <div class="col-md-6">
+                                                                        <div class="radio"><label
+                                                                                for="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_etat_commercant">
+                                                                            <input class="field"
+                                                                                   id="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_etat_commercant"
+                                                                                   name="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_etat_commercant"
+                                                                                   type="radio" value="1"/> Actif
+                                                                        </label></div>
+                                                                    </div>
+                                                                    <div class="col-md-6">
+                                                                        <div class="radio"><label
+                                                                                for="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_etat_commercant">
+                                                                            <input class="field"
+                                                                                   id="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_etat_commercant"
+                                                                                   name="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_etat_commercant"
+                                                                                   type="radio" value="0"/> Radié
+                                                                        </label></div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </fieldset>
+                                                    <fieldset>
+                                                        <legend>Recherche par les informations du commercant :</legend>
+                                                        <div class="row">
+                                                            <div class="col-md-6 col-sm-12">
+                                                                <div class="form-group input-text-wrapper"><label
+                                                                        class="control-label"
+                                                                        for="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_nom">
+                                                                    Nom </label> <input class="field form-control"
+                                                                                        id="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_nom"
+                                                                                        name="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_nom"
+                                                                                        type="text" value=""/></div>
+                                                            </div>
+                                                            <div class="col-md-6 col-sm-12">
+                                                                <div class="form-group input-text-wrapper"><label
+                                                                        class="control-label"
+                                                                        for="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_prenom">
+                                                                    Prénom </label> <input class="field form-control"
+                                                                                           id="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_prenom"
+                                                                                           name="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_prenom"
+                                                                                           type="text" value=""/></div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="row">
+                                                            <div class="col-md-6 col-sm-12">
+                                                                <div class="form-group input-text-wrapper"><label
+                                                                        class="control-label"
+                                                                        for="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_d_naiss">
+                                                                    Date de naissance </label> <input
+                                                                        class="field form-control"
+                                                                        id="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_d_naiss"
+                                                                        name="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_d_naiss"
+                                                                        type="date" value=""/></div>
+                                                            </div>
+                                                            <div class="col-md-6 col-sm-12 presume">
+                                                                <div class="form-group form-inline input-checkbox-wrapper">
+                                                                    <label for="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_presume">
+                                                                        <input class="field"
+                                                                               id="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_presume"
+                                                                               name="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_presume"
+                                                                               onClick="" type="checkbox"/> Présumé
+                                                                    </label></div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="row">
+                                                            <div class="col-md-6 col-sm-12 max-size-list">
+                                                                <div class="form-group input-text-wrapper"><label
+                                                                        class="control-label"
+                                                                        for="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_nation">
+                                                                    Nationalité </label> <input
+                                                                        class="field form-control"
+                                                                        id="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_nation"
+                                                                        name="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_nation"
+                                                                        type="text" value=""/></div>
+                                                            </div>
+                                                            <div class="col-md-6 col-sm-12 "></div>
+                                                        </div>
+                                                    </fieldset>
+                                                    <div class="row" id="actionButtons">
+                                                        <div class="col-md-6 text-center">
+                                                            <button class="btn btn-valide btn-primary btn-default"
+                                                                    id="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_Rechercher"
+                                                                    name="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_Rechercher"
+                                                                    type="submit"><span
+                                                                    class="lfr-btn-label">Rechercher</span></button>
+                                                        </div>
+                                                        <div class="col-md-6 text-center">
+                                                            <button class="btn btn-default"
+                                                                    id="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_nvl-rech"
+                                                                    name="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_nvl-rech"
+                                                                    onClick="resetRecherche();" type="button"><span
+                                                                    class="lfr-btn-label">Nouvelle recherche </span>
+                                                            </button>
+                                                        </div>
+                                                    </div>
+                                                    <input class="field form-control"
+                                                           id="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_checkboxNames"
+                                                           name="_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_checkboxNames"
+                                                           type="hidden" value="presume"/></form>
+                                            </div>
+                                            <style> button {
+                                                width: 50%;
+                                            } </style>
+                                            <script type="text/javascript"></script>
+                                            <!-- Fonction pour le bouton Nouvelle recherche ajouter par lili -->
+                                            <!-- N'autorise que des chiffres dans les cases 1 et 3 du NRC (evite les caracteres qui cassent la requete SQL) -->
+                                            <!-- Empeche la double soumission du formulaire de recherche PP --> </body>
+                                            </html>
+                                        </div>
+                                    </div>
+                                </div>
+                            </section>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <form action="#" class="hide" id="hrefFm" method="post" name="hrefFm"><span></span><input hidden type="submit"/>
+        </form>
+    </section>
+    <footer id="footer" role="contentinfo">
+        <div class="portlet-boundary portlet-boundary_com_liferay_journal_content_web_portlet_JournalContentPortlet_ portlet-static portlet-static-end portlet-decorate portlet-journal-content "
+             id="p_p_id_com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_FOOTER_"><span
+                id="p_com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_FOOTER"></span>
+            <section class="portlet"
+                     id="portlet_com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_FOOTER">
+                <div class="portlet-content">
+                    <div class="autofit-float autofit-row portlet-header">
+                        <div class="autofit-col autofit-col-expand"><h2 class="portlet-title-text">FOOTER</h2></div>
+                        <div class="autofit-col autofit-col-end">
+                            <div class="autofit-section">
+                                <div class="visible-interaction">
+                                    <div class="dropdown lfr-icon-menu btn btn-monospaced btn-sm"><a
+                                            class="direction-left-side dropdown-toggle icon-monospaced "
+                                            href="javascript:;"
+                                            id="_com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_FOOTER_hjzj___menu"
+                                            title="Options de contenu web"> <span id="ored____"><svg
+                                            class="lexicon-icon lexicon-icon-ellipsis-v" focusable="false"
+                                            role="presentation"><use
+                                            data-href="https://sidjilcom.cnrc.dz/o/cnrc-public-theme/images/lexicon/icons.svg#ellipsis-v"></use></svg></span>
+                                    </a>
+                                        <script type="text/javascript">AUI().use("liferay-menu", function (A) {
+                                            (function () {
+                                                var $ = AUI.$;
+                                                var _ = AUI._;
+                                                Liferay.Menu.register("_com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_FOOTER_hjzj___menu")
+                                            })()
+                                        });</script>
+                                        <ul class="dropdown-menu dropdown-menu-left-side">
+                                            <li class="" role="presentation"><a
+                                                    href="https://sidjilcom.cnrc.dz/group/sidjilcom/~/control_panel/manage?p_p_id=com_liferay_journal_web_portlet_JournalPortlet&amp;p_p_lifecycle=0&amp;p_p_state=maximized&amp;p_p_mode=view&amp;_com_liferay_journal_web_portlet_JournalPortlet_mvcPath=%2Fedit_ddm_template.jsp&amp;_com_liferay_journal_web_portlet_JournalPortlet_redirect=%2Fgroup%2Fsidjilcom%2Frepertoire-des-commercants%3Fp_p_id%3Ddz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_mvcPath%3D%252FrecherchePP.jsp&amp;_com_liferay_journal_web_portlet_JournalPortlet_ddmTemplateId=40409&amp;p_p_auth=ViMOe9PG"
+                                                    target="_self" class=" lfr-icon-item taglib-icon"
+                                                    id="_com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_FOOTER_editTemplateIcon"
+                                                    role="menuitem"> <span class="taglib-text-icon">Modifier le modèle de document</span>
+                                            </a></li>
+                                        </ul>
+                                    </div>
+                                    <script type="text/javascript">AUI().use("liferay-menu", function (A) {
+                                        (function () {
+                                            var $ = AUI.$;
+                                            var _ = AUI._;
+                                            Liferay.Menu.handleFocus("#_com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_FOOTER_hjzj___menumenu")
+                                        })()
+                                    });</script>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class=" portlet-content-container">
+                        <div class="portlet-body">
+                            <div class="" data-fragments-editor-item-id="20401-42717"
+                                 data-fragments-editor-item-type="fragments-editor-mapped-item">
+                                <div class="journal-content-article " data-analytics-asset-id="59593"
+                                     data-analytics-asset-title="FOOTER" data-analytics-asset-type="web-content">
+                                    <footer>
+                                        <div class="top-footer row">
+                                            <div class="col">
+                                                <picture data-fileentryid="35394">
+                                                    <source media="(max-width:233px)"
+                                                            srcset="/o/adaptive-media/image/35394/Thumbnail-300x300/Logo+CNRC.png?t=1640001265522"/>
+                                                    <source media="(max-width:350px) and (min-width:233px)"
+                                                            srcset="/o/adaptive-media/image/35394/Preview-1000x0/Logo+CNRC.png?t=1640001265522"/>
+                                                    <img class="company-logo" alt="logo_white" data-fileentryid="35394"
+                                                         src="/documents/34501/35188/Logo+CNRC.png/47645fff-4d9c-1008-e1a0-6349815f74d1?t=1640001265522"/>
+                                                </picture>
+                                            </div>
+                                            <div class="col">
+                                                <div><span class="title-group">à propos</span> <a
+                                                        href="/fr/web/sidjilcom/a-propos"> Le CNRC </a> <a
+                                                        href="/fr/web/sidjilcom/error"> Devenir membre </a> <a
+                                                        href="/fr/web/sidjilcom/subscription-process"> Abonnement </a>
+                                                </div>
+                                            </div>
+                                            <div class="col">
+                                                <div><span class="title-group">Liens utiles</span> <a
+                                                        href="/fr/web/sidjilcom/t%C3%A9l%C3%A9chargements">
+                                                    Téléchargements </a> <a href="/fr/web/sidjilcom/plan-du-site"> Plan
+                                                    du site </a> <a
+                                                        href="/fr/web/sidjilcom/politique-de-protection-des-donn%C3%A9es">
+                                                    Politique de Protection des Données à Caractère Personnel </a></div>
+                                            </div>
+                                            <div class="col">
+                                                <div><span class="title-group">Lecteur RCE</span></div>
+                                                <div class="d-flex align-items-center justify-content-center"><a
+                                                        href="/fr/web/sidjilcom/rce">
+                                                    <picture data-fileentryid="35387">
+                                                        <source media="(max-width:120px)"
+                                                                srcset="/o/adaptive-media/image/35387/Preview-1000x0/smart+cnrc_ajust%C3%A9.png?t=1640001180831"/>
+                                                        <source media="(max-width:120px) and (min-width:120px)"
+                                                                srcset="/o/adaptive-media/image/35387/Thumbnail-300x300/smart+cnrc_ajust%C3%A9.png?t=1640001180831"/>
+                                                        <img class="img-bloc" alt="lecteur_rce" data-fileentryid="35387"
+                                                             src="/documents/34501/0/smart+cnrc_ajust%C3%A9.png/652cd6d6-f3cb-0c03-ac45-016727b2512e?t=1640001180831"/>
+                                                    </picture>
+                                                </a></div>
+                                            </div>
+                                        </div>
+                                        <div class="bottom-footer">
+                                            <div class="mx-3"> © COPYRIGHT 2024 CNRC - Tous droits réservés. POWERED BY
+                                                :DSI
+                                            </div>
+                                            <div class="social-group">
+                                                <div class="d-flex"><a class="icon-facebook social mx-2"
+                                                                       href="https://www.facebook.com/CNRCDZ?ref=br_rs"> </a>
+                                                    <a class="icon-twitter social mx-2"
+                                                       href="https://twitter.com/cnrc_info"> </a> <a
+                                                            class="icon-youtube social mx-2"
+                                                            href="https://www.youtube.com/channel/UCoNyGF7zYX1_FBlJ_wSoETQ"> </a>
+                                                    <a class="icon-instagram social mx-2"
+                                                       href="https://www.instagram.com/registre.du.commerce/?hl=fr"> </a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </footer>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </footer>
+</div>
+<script src="/combo?browserId=other&amp;minifierType=&amp;themeId=cnrcpublictheme_WAR_cnrcpublictheme&amp;languageId=fr_FR&amp;b=7201&amp;dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK:%2Fjs%2Fmain.js&amp;t=1791367398000"
+        type="text/javascript"></script>
+<script type="text/javascript">Liferay.BrowserSelectors.run();</script>
+<script type="text/javascript">Liferay.currentURL = "/group/sidjilcom/repertoire-des-commercants?p_p_id\x3ddz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK\x26p_p_lifecycle\x3d0\x26p_p_state\x3dnormal\x26p_p_mode\x3dview\x26_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_mvcPath\x3d%2FrecherchePP.jsp";
+Liferay.currentURLEncoded = "%2Fgroup%2Fsidjilcom%2Frepertoire-des-commercants%3Fp_p_id%3Ddz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_mvcPath%3D%252FrecherchePP.jsp";</script>
+<script type="text/javascript"></script>
+<script type="text/javascript">(function () {
+    var $ = AUI.$;
+    var _ = AUI._;
+    var onVote = function (event) {
+        if (window.Analytics) Analytics.send("VOTE", "Ratings", {
+            className: event.className,
+            classPK: event.classPK,
+            ratingType: event.ratingType,
+            score: event.score
+        })
+    };
+    var onDestroyPortlet = function () {
+        Liferay.detach("ratings:vote", onVote);
+        Liferay.detach("destroyPortlet", onDestroyPortlet)
+    };
+    Liferay.on("ratings:vote", onVote);
+    Liferay.on("destroyPortlet", onDestroyPortlet)
+})();
+(function () {
+    var $ = AUI.$;
+    var _ = AUI._;
+    var pathnameRegexp = /\/documents\/(\d+)\/(\d+)\/(.+?)\/([^&]+)/;
+
+    function handleDownloadClick(event) {
+        if (event.target.nodeName.toLowerCase() === "a" && window.Analytics) {
+            var anchor = event.target;
+            var match = pathnameRegexp.exec(anchor.pathname);
+            var fileEntryId = anchor.dataset.analyticsFileEntryId || anchor.parentElement && anchor.parentElement.dataset.analyticsFileEntryId;
+            if (fileEntryId && match) {
+                var getParameterValue = function (parameterName) {
+                    var result = null;
+                    anchor.search.substr(1).split("\x26").forEach(function (item) {
+                        var tmp =
+                            item.split("\x3d");
+                        if (tmp[0] === parameterName) result = decodeURIComponent(tmp[1])
+                    });
+                    return result
+                };
+                Analytics.send("documentDownloaded", "Document", {
+                    groupId: match[1],
+                    fileEntryId: fileEntryId,
+                    preview: !!window._com_liferay_document_library_analytics_isViewFileEntry,
+                    title: decodeURIComponent(match[3].replace(/\+/gi, " ")),
+                    version: getParameterValue("version")
+                })
+            }
+        }
+    }
+
+    document.body.addEventListener("click", handleDownloadClick);
+    var onDestroyPortlet = function () {
+        document.body.removeEventListener("click", handleDownloadClick);
+        Liferay.detach("destroyPortlet", onDestroyPortlet)
+    };
+    Liferay.on("destroyPortlet", onDestroyPortlet)
+})();
+(function () {
+    var $ = AUI.$;
+    var _ = AUI._;
+    var onDestroyPortlet = function () {
+        Liferay.detach("messagePosted", onMessagePosted);
+        Liferay.detach("destroyPortlet", onDestroyPortlet)
+    };
+    Liferay.on("destroyPortlet", onDestroyPortlet);
+    var onMessagePosted = function (event) {
+        if (window.Analytics) Analytics.send("posted", "Comment", {
+            className: event.className,
+            classPK: event.classPK,
+            commentId: event.commentId,
+            text: event.text
+        })
+    };
+    Liferay.on("messagePosted", onMessagePosted)
+})();
+(function () {
+    var $ = AUI.$;
+    var _ = AUI._;
+    var onShare = function (data) {
+        if (window.Analytics) Analytics.send("shared", "SocialBookmarks", {
+            className: data.className,
+            classPK: data.classPK,
+            type: data.type,
+            url: data.url
+        })
+    };
+    var onDestroyPortlet = function () {
+        Liferay.detach("socialBookmarks:share", onShare);
+        Liferay.detach("destroyPortlet", onDestroyPortlet)
+    };
+    Liferay.on("socialBookmarks:share", onShare);
+    Liferay.on("destroyPortlet", onDestroyPortlet)
+})();
+if (Liferay.Data.ICONS_INLINE_SVG) svg4everybody({attributeName: "data-href", polyfill: true});
+Liferay.Portlet.register("com_liferay_site_navigation_language_web_portlet_SiteNavigationLanguagePortlet_INSTANCE_LANGUAGE_SCREEN");
+Liferay.Portlet.onLoad({
+    canEditTitle: false,
+    columnPos: 0,
+    isStatic: "end",
+    namespacedId: "p_p_id_com_liferay_site_navigation_language_web_portlet_SiteNavigationLanguagePortlet_INSTANCE_LANGUAGE_SCREEN_",
+    portletId: "com_liferay_site_navigation_language_web_portlet_SiteNavigationLanguagePortlet_INSTANCE_LANGUAGE_SCREEN",
+    refreshURL: "/c/portal/render_portlet?p_l_id\x3d48\x26p_p_id\x3dcom_liferay_site_navigation_language_web_portlet_SiteNavigationLanguagePortlet_INSTANCE_LANGUAGE_SCREEN\x26p_p_lifecycle\x3d0\x26p_t_lifecycle\x3d0\x26p_p_state\x3dnormal\x26p_p_mode\x3dview\x26p_p_col_id\x3dnull\x26p_p_col_pos\x3dnull\x26p_p_col_count\x3dnull\x26p_p_static\x3d1\x26p_p_isolated\x3d1\x26currentURL\x3d%2Fgroup%2Fsidjilcom%2Frepertoire-des-commercants%3Fp_p_id%3Ddz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_mvcPath%3D%252FrecherchePP.jsp\x26settingsScope\x3dportletInstance",
+    refreshURLData: {}
+});
+Liferay.Portlet.register("com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_SOCIAL_MEDIA_MOBILE");
+Liferay.Portlet.onLoad({
+    canEditTitle: false,
+    columnPos: 0,
+    isStatic: "end",
+    namespacedId: "p_p_id_com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_SOCIAL_MEDIA_MOBILE_",
+    portletId: "com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_SOCIAL_MEDIA_MOBILE",
+    refreshURL: "/c/portal/render_portlet?p_l_id\x3d48\x26p_p_id\x3dcom_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_SOCIAL_MEDIA_MOBILE\x26p_p_lifecycle\x3d0\x26p_t_lifecycle\x3d0\x26p_p_state\x3dnormal\x26p_p_mode\x3dview\x26p_p_col_id\x3dnull\x26p_p_col_pos\x3dnull\x26p_p_col_count\x3dnull\x26p_p_static\x3d1\x26p_p_isolated\x3d1\x26currentURL\x3d%2Fgroup%2Fsidjilcom%2Frepertoire-des-commercants%3Fp_p_id%3Ddz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_mvcPath%3D%252FrecherchePP.jsp\x26settingsScope\x3dportletInstance",
+    refreshURLData: {}
+});
+Liferay.Portlet.register("com_liferay_product_navigation_user_personal_bar_web_portlet_ProductNavigationUserPersonalBarPortlet");
+Liferay.Portlet.onLoad({
+    canEditTitle: false,
+    columnPos: 0,
+    isStatic: "end",
+    namespacedId: "p_p_id_com_liferay_product_navigation_user_personal_bar_web_portlet_ProductNavigationUserPersonalBarPortlet_",
+    portletId: "com_liferay_product_navigation_user_personal_bar_web_portlet_ProductNavigationUserPersonalBarPortlet",
+    refreshURL: "/c/portal/render_portlet?p_l_id\x3d48\x26p_p_id\x3dcom_liferay_product_navigation_user_personal_bar_web_portlet_ProductNavigationUserPersonalBarPortlet\x26p_p_lifecycle\x3d0\x26p_t_lifecycle\x3d0\x26p_p_state\x3dnormal\x26p_p_mode\x3dview\x26p_p_col_id\x3dnull\x26p_p_col_pos\x3dnull\x26p_p_col_count\x3dnull\x26p_p_static\x3d1\x26p_p_isolated\x3d1\x26currentURL\x3d%2Fgroup%2Fsidjilcom%2Frepertoire-des-commercants%3Fp_p_id%3Ddz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_mvcPath%3D%252FrecherchePP.jsp\x26settingsScope\x3dportletInstance",
+    refreshURLData: {}
+});
+Liferay.Portlet.register("com_liferay_product_navigation_user_personal_bar_web_portlet_ProductNavigationUserPersonalBarPortlet");
+Liferay.Portlet.onLoad({
+    canEditTitle: false,
+    columnPos: 0,
+    isStatic: "end",
+    namespacedId: "p_p_id_com_liferay_product_navigation_user_personal_bar_web_portlet_ProductNavigationUserPersonalBarPortlet_",
+    portletId: "com_liferay_product_navigation_user_personal_bar_web_portlet_ProductNavigationUserPersonalBarPortlet",
+    refreshURL: "/c/portal/render_portlet?p_l_id\x3d48\x26p_p_id\x3dcom_liferay_product_navigation_user_personal_bar_web_portlet_ProductNavigationUserPersonalBarPortlet\x26p_p_lifecycle\x3d0\x26p_t_lifecycle\x3d0\x26p_p_state\x3dnormal\x26p_p_mode\x3dview\x26p_p_col_id\x3dnull\x26p_p_col_pos\x3dnull\x26p_p_col_count\x3dnull\x26p_p_static\x3d1\x26p_p_isolated\x3d1\x26currentURL\x3d%2Fgroup%2Fsidjilcom%2Frepertoire-des-commercants%3Fp_p_id%3Ddz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_mvcPath%3D%252FrecherchePP.jsp\x26settingsScope\x3dportletInstance",
+    refreshURLData: {}
+});
+Liferay.Portlet.register("com_liferay_site_navigation_language_web_portlet_SiteNavigationLanguagePortlet_INSTANCE_LANGUAGE_MOBILE");
+Liferay.Portlet.onLoad({
+    canEditTitle: false,
+    columnPos: 0,
+    isStatic: "end",
+    namespacedId: "p_p_id_com_liferay_site_navigation_language_web_portlet_SiteNavigationLanguagePortlet_INSTANCE_LANGUAGE_MOBILE_",
+    portletId: "com_liferay_site_navigation_language_web_portlet_SiteNavigationLanguagePortlet_INSTANCE_LANGUAGE_MOBILE",
+    refreshURL: "/c/portal/render_portlet?p_l_id\x3d48\x26p_p_id\x3dcom_liferay_site_navigation_language_web_portlet_SiteNavigationLanguagePortlet_INSTANCE_LANGUAGE_MOBILE\x26p_p_lifecycle\x3d0\x26p_t_lifecycle\x3d0\x26p_p_state\x3dnormal\x26p_p_mode\x3dview\x26p_p_col_id\x3dnull\x26p_p_col_pos\x3dnull\x26p_p_col_count\x3dnull\x26p_p_static\x3d1\x26p_p_isolated\x3d1\x26currentURL\x3d%2Fgroup%2Fsidjilcom%2Frepertoire-des-commercants%3Fp_p_id%3Ddz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_mvcPath%3D%252FrecherchePP.jsp\x26settingsScope\x3dportletInstance",
+    refreshURLData: {}
+});
+Liferay.Portlet.register("com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_FOOTER");
+Liferay.Portlet.onLoad({
+    canEditTitle: false,
+    columnPos: 0,
+    isStatic: "end",
+    namespacedId: "p_p_id_com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_FOOTER_",
+    portletId: "com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_FOOTER",
+    refreshURL: "/c/portal/render_portlet?p_l_id\x3d48\x26p_p_id\x3dcom_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_FOOTER\x26p_p_lifecycle\x3d0\x26p_t_lifecycle\x3d0\x26p_p_state\x3dnormal\x26p_p_mode\x3dview\x26p_p_col_id\x3dnull\x26p_p_col_pos\x3dnull\x26p_p_col_count\x3dnull\x26p_p_static\x3d1\x26p_p_isolated\x3d1\x26currentURL\x3d%2Fgroup%2Fsidjilcom%2Frepertoire-des-commercants%3Fp_p_id%3Ddz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_mvcPath%3D%252FrecherchePP.jsp\x26settingsScope\x3dportletInstance",
+    refreshURLData: {}
+});
+Liferay.Portlet.register("com_liferay_portal_search_web_search_bar_portlet_SearchBarPortlet_INSTANCE_templateSearch");
+Liferay.Portlet.onLoad({
+    canEditTitle: false,
+    columnPos: 0,
+    isStatic: "end",
+    namespacedId: "p_p_id_com_liferay_portal_search_web_search_bar_portlet_SearchBarPortlet_INSTANCE_templateSearch_",
+    portletId: "com_liferay_portal_search_web_search_bar_portlet_SearchBarPortlet_INSTANCE_templateSearch",
+    refreshURL: "/c/portal/render_portlet?p_l_id\x3d48\x26p_p_id\x3dcom_liferay_portal_search_web_search_bar_portlet_SearchBarPortlet_INSTANCE_templateSearch\x26p_p_lifecycle\x3d0\x26p_t_lifecycle\x3d0\x26p_p_state\x3dnormal\x26p_p_mode\x3dview\x26p_p_col_id\x3dnull\x26p_p_col_pos\x3dnull\x26p_p_col_count\x3dnull\x26p_p_static\x3d1\x26p_p_isolated\x3d1\x26currentURL\x3d%2Fgroup%2Fsidjilcom%2Frepertoire-des-commercants%3Fp_p_id%3Ddz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_mvcPath%3D%252FrecherchePP.jsp\x26settingsScope\x3dportletInstance",
+    refreshURLData: {}
+});
+Liferay.Portlet.register("com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_SOCIAL_MEDIA_SCREEN");
+Liferay.Portlet.onLoad({
+    canEditTitle: false,
+    columnPos: 0,
+    isStatic: "end",
+    namespacedId: "p_p_id_com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_SOCIAL_MEDIA_SCREEN_",
+    portletId: "com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_SOCIAL_MEDIA_SCREEN",
+    refreshURL: "/c/portal/render_portlet?p_l_id\x3d48\x26p_p_id\x3dcom_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_SOCIAL_MEDIA_SCREEN\x26p_p_lifecycle\x3d0\x26p_t_lifecycle\x3d0\x26p_p_state\x3dnormal\x26p_p_mode\x3dview\x26p_p_col_id\x3dnull\x26p_p_col_pos\x3dnull\x26p_p_col_count\x3dnull\x26p_p_static\x3d1\x26p_p_isolated\x3d1\x26currentURL\x3d%2Fgroup%2Fsidjilcom%2Frepertoire-des-commercants%3Fp_p_id%3Ddz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_mvcPath%3D%252FrecherchePP.jsp\x26settingsScope\x3dportletInstance",
+    refreshURLData: {}
+});
+
+function resetRecherche() {
+    var form = document.getElementById("_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_fm");
+    if (form) {
+        form.reset();
+        $("#_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_nrc2").val("-1");
+        $("#_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_nrc5").val("-1");
+        $("#_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_secteur").val("-1");
+        $("#_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_forme_juridi").val("-1");
+        $("#_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_qualite_associe").val("-1");
+        $('input[name\x3d"_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_CRCE"]').prop("checked", false);
+        $('input[name\x3d"_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_etat_commercant"]').prop("checked",
+            false);
+        window.scrollTo({top: 0, behavior: "smooth"});
+        $("#_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_nrcNumMsg").hide()
+    }
+}
+
+(function () {
+    function filtrerNumerique(id) {
+        $("#_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_" + id).on("input", function () {
+            var valeur = $(this).val();
+            var filtre = valeur.replace(/[^0-9]/g, "");
+            if (filtre !== valeur) $("#_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_nrcNumMsg").show(); else $("#_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_nrcNumMsg").hide();
+            $(this).val(filtre)
+        })
+    }
+
+    filtrerNumerique("nrc1");
+    filtrerNumerique("nrc3")
+})();
+(function () {
+    var submitted = false;
+    $("#_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_fm").on("submit", function (e) {
+        if (submitted) {
+            e.preventDefault();
+            return false
+        }
+        submitted = true;
+        $("#_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_Rechercher").attr("disabled", true)
+    })
+})();
+language = "fr";
+AUI().use("autocomplete-list", "aui-base", "aui-io-request", "autocomplete-filters", "autocomplete-highlighters", function (A) {
+    A.io.request("https://sidjilcom.cnrc.dz/group/sidjilcom/repertoire-des-commercants?p_p_id\x3ddz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK\x26p_p_lifecycle\x3d2\x26p_p_state\x3dnormal\x26p_p_mode\x3dview\x26p_p_cacheability\x3dcacheLevelPage\x26_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_cmd\x3dget_all_comWil\x26_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_mvcPath\x3d%2FrecherchePP.jsp",
+        {
+            dataType: "json", method: "GET", on: {
+                success: function () {
+                    if (language == "ar") libeleComWil = "libeleComWilAr"; else libeleComWil = "libeleComWilFr";
+                    new A.AutoCompleteList({
+                        allowBrowserAutocomplete: "false",
+                        activateFirstItem: "true",
+                        inputNode: "#_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_wilcom",
+                        resultTextLocator: libeleComWil,
+                        render: "true",
+                        resultHighlighter: ["phraseMatch"],
+                        resultFilters: ["phraseMatch"],
+                        source: this.get("responseData")
+                    })
+                }
+            }
+        })
+});
+getActivites("-1");
+$("#_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_secteur").on("change", function () {
+    secteur = $("#_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_secteur").val();
+    getActivites(secteur);
+    $("#_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_activite").attr("autocomplete", "off")
+});
+
+function getActivites(secteur) {
+    AUI().use("autocomplete-list", "aui-base", "aui-io-request", "autocomplete-filters", "autocomplete-highlighters", function (A) {
+        A.io.request("https://sidjilcom.cnrc.dz/group/sidjilcom/repertoire-des-commercants?p_p_id\x3ddz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK\x26p_p_lifecycle\x3d2\x26p_p_state\x3dnormal\x26p_p_mode\x3dview\x26p_p_cacheability\x3dcacheLevelPage\x26_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_cmd\x3dgetActivites\x26_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_mvcPath\x3d%2FrecherchePP.jsp",
+            {
+                dataType: "json",
+                data: {"_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_secteur": secteur},
+                method: "GET",
+                on: {
+                    success: function () {
+                        if (language == "ar") libeleAct = "libeleActAr"; else libeleAct = "libeleActFr";
+                        new A.AutoCompleteList({
+                            allowBrowserAutocomplete: "false",
+                            activateFirstItem: "true",
+                            inputNode: "#_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_activite",
+                            resultTextLocator: libeleAct,
+                            render: "true",
+                            resultHighlighter: ["phraseMatch"],
+                            resultFilters: ["phraseMatch"],
+                            source: this.get("responseData")
+                        });
+                        $("#_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_activite").attr("autocomplete", "off")
+                    }
+                }
+            })
+    })
+}
+
+AUI().use("autocomplete-list", "aui-base", "aui-io-request", "autocomplete-filters", "autocomplete-highlighters", function (A) {
+    A.io.request("https://sidjilcom.cnrc.dz/group/sidjilcom/repertoire-des-commercants?p_p_id\x3ddz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK\x26p_p_lifecycle\x3d2\x26p_p_state\x3dnormal\x26p_p_mode\x3dview\x26p_p_cacheability\x3dcacheLevelPage\x26_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_cmd\x3dget_all_nationalite\x26_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_mvcPath\x3d%2FrecherchePP.jsp", {
+        dataType: "json",
+        method: "GET", on: {
+            success: function () {
+                if (language == "ar") libeleCNationalite = "libeleCNationaliteAr"; else libeleCNationalite = "libeleCNationaliteFr";
+                new A.AutoCompleteList({
+                    allowBrowserAutocomplete: "false",
+                    activateFirstItem: "true",
+                    inputNode: "#_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_nation",
+                    resultTextLocator: libeleCNationalite,
+                    render: "true",
+                    resultHighlighter: ["phraseMatch"],
+                    resultFilters: ["phraseMatch"],
+                    source: this.get("responseData")
+                })
+            }
+        }
+    })
+});
+Liferay.Portlet.register("dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK");
+Liferay.Portlet.onLoad({
+    canEditTitle: false,
+    columnPos: 0,
+    isStatic: "end",
+    namespacedId: "p_p_id_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_",
+    portletId: "dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK",
+    refreshURL: "/c/portal/render_portlet?p_l_id\x3d48\x26p_p_id\x3ddz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK\x26p_p_lifecycle\x3d0\x26p_t_lifecycle\x3d0\x26p_p_state\x3dnormal\x26p_p_mode\x3dview\x26p_p_col_id\x3dcolumn-1\x26p_p_col_pos\x3d0\x26p_p_col_count\x3d1\x26p_p_isolated\x3d1\x26currentURL\x3d%2Fgroup%2Fsidjilcom%2Frepertoire-des-commercants%3Fp_p_id%3Ddz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_mvcPath%3D%252FrecherchePP.jsp",
+    refreshURLData: {"_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_mvcPath": ["/recherchePP.jsp"]}
+});
+Liferay.Portlet.register("com_liferay_product_navigation_product_menu_web_portlet_ProductMenuPortlet");
+Liferay.Portlet.onLoad({
+    canEditTitle: false,
+    columnPos: 0,
+    isStatic: "end",
+    namespacedId: "p_p_id_com_liferay_product_navigation_product_menu_web_portlet_ProductMenuPortlet_",
+    portletId: "com_liferay_product_navigation_product_menu_web_portlet_ProductMenuPortlet",
+    refreshURL: "/c/portal/render_portlet?p_l_id\x3d48\x26p_p_id\x3dcom_liferay_product_navigation_product_menu_web_portlet_ProductMenuPortlet\x26p_p_lifecycle\x3d0\x26p_t_lifecycle\x3d0\x26p_p_state\x3dnormal\x26p_p_mode\x3dview\x26p_p_col_id\x3dnull\x26p_p_col_pos\x3dnull\x26p_p_col_count\x3dnull\x26p_p_static\x3d1\x26p_p_isolated\x3d1\x26currentURL\x3d%2Fgroup%2Fsidjilcom%2Frepertoire-des-commercants%3Fp_p_id%3Ddz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_mvcPath%3D%252FrecherchePP.jsp\x26settingsScope\x3dportletInstance",
+    refreshURLData: {}
+});
+Liferay.Loader.require("metal-dom/src/all/dom", "clay-tooltip/src/ClayTooltip", function (metalDomSrcAllDom, clayTooltipSrcClayTooltip) {
+    (function () {
+        var dom = metalDomSrcAllDom;
+        var ClayTooltip = clayTooltipSrcClayTooltip;
+        (function () {
+            var $ = AUI.$;
+            var _ = AUI._;
+            var focusInPortletHandler = dom.delegate(document, "focusin", ".portlet", function (event) {
+                dom.addClasses(dom.closest(event.delegateTarget, ".portlet"), "open")
+            });
+            var focusOutPortletHandler = dom.delegate(document, "focusout", ".portlet", function (event) {
+                dom.removeClasses(dom.closest(event.delegateTarget, ".portlet"),
+                    "open")
+            })
+        })();
+        (function () {
+            var $ = AUI.$;
+            var _ = AUI._;
+            if (!Liferay.Data.LFR_PORTAL_CLAY_TOOLTIP) Liferay.Data.LFR_PORTAL_CLAY_TOOLTIP = ClayTooltip.default.init({
+                selectors: [".manage-collaborators-dialog .lexicon-icon[data-title]:not(.lfr-portal-tooltip)", ".manage-collaborators-dialog .lexicon-icon[title]:not(.lfr-portal-tooltip)", ".management-bar [data-title]:not(.lfr-portal-tooltip)", ".management-bar [title]:not(.lfr-portal-tooltip)", ".preview-toolbar-container [data-title]:not(.lfr-portal-tooltip)", ".preview-toolbar-container [title]:not(.lfr-portal-tooltip)",
+                    ".progress-container[data-title]", ".source-editor__fixed-text__help[data-title]", ".taglib-discussion [data-title]:not(.lfr-portal-tooltip)", '.taglib-discussion [title]:not(.lfr-portal-tooltip):not([title\x3d""])', ".upper-tbar [data-title]:not(.lfr-portal-tooltip)", ".upper-tbar [title]:not(.lfr-portal-tooltip)"]
+            })
+        })()
+    })()
+});
+AUI().use("aui-tooltip", "liferay-product-navigation-control-menu", "liferay-menu", "liferay-notice", "aui-base", "liferay-form", "liferay-poller", function (A) {
+    (function () {
+        var $ = AUI.$;
+        var _ = AUI._;
+        Liferay.ControlMenu.init("#controlMenu");
+        var sidenavToggles = document.querySelectorAll('#ControlMenu [data-toggle\x3d"liferay-sidenav"]');
+        var sidenavInstances = Array.from(sidenavToggles).map(function (toggle) {
+            return Liferay.SideNavigation.instance(toggle)
+        });
+        sidenavInstances.forEach(function (instance) {
+            instance.on("openStart.lexicon.sidenav",
+                function (event, source) {
+                    sidenavInstances.forEach(function (sidenav) {
+                        if (sidenav !== source) sidenav.hide()
+                    })
+                })
+        })
+    })();
+    (function () {
+        var $ = AUI.$;
+        var _ = AUI._;
+        if (A.UA.mobile) Liferay.Util.addInputCancel()
+    })();
+    (function () {
+        var $ = AUI.$;
+        var _ = AUI._;
+        if (!Liferay.Data.LFR_PORTAL_TOOLTIP) {
+            var triggerShowEvent = ["mouseenter", "MSPointerDown", "touchstart"];
+            if (A.UA.ios) triggerShowEvent = ["touchstart"];
+            Liferay.Data.LFR_PORTAL_TOOLTIP = new A.TooltipDelegate({
+                constrain: true,
+                opacity: 1,
+                trigger: ".lfr-portal-tooltip",
+                triggerHideEvent: ["click",
+                    "mouseleave", "MSPointerUp", "touchend"],
+                triggerShowEvent: triggerShowEvent,
+                visible: false,
+                zIndex: Liferay.zIndex.TOOLTIP
+            });
+            Liferay.on("beforeNavigate", function (event) {
+                Liferay.Data.LFR_PORTAL_TOOLTIP.getTooltip().hide()
+            })
+        }
+    })();
+    (function () {
+        var $ = AUI.$;
+        var _ = AUI._;
+        new Liferay.Menu;
+        var liferayNotices = Liferay.Data.notices;
+        for (var i = 1; i < liferayNotices.length; i++) new Liferay.Notice(liferayNotices[i]);
+        Liferay.Poller.init({encryptedUserId: "b/auHlSkKLUQNNu0M0L0ng\x3d\x3d", supportsComet: false})
+    })();
+    (function () {
+        var $ =
+            AUI.$;
+        var _ = AUI._;
+        Liferay.Form.register({
+            id: "_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_fm",
+            fieldRules: [],
+            validateOnBlur: true
+        });
+        var onDestroyPortlet = function (event) {
+            if (event.portletId === "dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK") delete Liferay.Form._INSTANCES["_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_fm"]
+        };
+        Liferay.on("destroyPortlet", onDestroyPortlet);
+        Liferay.fire("_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_formReady", {formName: "_dz_cnrc_sidjilcom_recherchedetaillee_portlet_RechercheDetailleePortlet_INSTANCE_yxIgukiX3JGK_fm"})
+    })()
+});</script>
+<script src="https://sidjilcom.cnrc.dz/o/cnrc-public-theme/js/main.js?browserId=other&amp;minifierType=js&amp;languageId=fr_FR&amp;b=7201&amp;t=1753518236000"
+        type="text/javascript"></script>
+<script type="text/javascript">AUI().use("aui-base", function (A) {
+    var frameElement = window.frameElement;
+    if (frameElement && frameElement.getAttribute("id") === "simulationDeviceIframe") A.getBody().addClass("lfr-has-simulation-panel")
+});</script>
+</body>
+</html>
